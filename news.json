@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T16:03:07.732Z",
+ "at": "2026-12-31T17:05:04.842Z",
  "items": [
   {
    "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
@@ -82,6 +82,14 @@
    "date": "Thu, 31 Dec 2026 06:48:52 GMT"
   },
   {
+   "title": "Canadian stocks are beating Wall Street — until you factor in the weaker loonie",
+   "summary": "",
+   "url": "https://www.cbc.ca/news/business/2027-tsx-versus-us-stocks-9.7477454?cmp=rss",
+   "source": "CBC News",
+   "category": "Canada",
+   "date": "Thu, 31 Dec 2026 11:46:26 EST"
+  },
+  {
    "title": "Canada's Cuba conundrum: Join Havana and call out U.S. aggression — or hold back to avoid 'triggering' Trump?",
    "summary": "",
    "url": "https://www.cbc.ca/news/canada/canada-cuba-us-relations-9.7477717?cmp=rss",
@@ -90,20 +98,12 @@
    "date": "Mon, 28 Dec 2026 09:02:46 EST"
   },
   {
-   "title": "Canadian stocks are beating Wall Street — until you factor in the weaker loonie",
-   "summary": "Oil shocks, rate hikes and an AI selloff reshaped markets in 2026 — leaving Canadians to weigh home-field advantage against global diversification in the new year.",
-   "url": "https://www.cbc.ca/news/business/2027-tsx-versus-us-stocks-9.7477454?cmp=rss",
+   "title": "AI sees your resumé first: Union calls for regulations amid discrimination concerns",
+   "summary": "A majority of employers are now turning to artificial intelligence to screen applicants, and students say that's made finding work harder than ever. A union representing thousands of professionals is warning Canadian lawmakers about how the technology can make discrimination hard",
+   "url": "https://www.cbc.ca/news/canada/saskatchewan/ai-is-seeing-your-resume-first-union-calls-for-regulations-amid-discrimination-concerns-9.7477740?cmp=rss",
    "source": "CBC News",
    "category": "Canada",
-   "date": "Thu, 31 Dec 2026 04:00:00 EST"
-  },
-  {
-   "title": "Hockey star Marie-Philip Poulin among those appointed to Order of Canada's highest level",
-   "summary": "Hockey legend Marie-Philip Poulin is among 79 new appointments to the Order of Canada.",
-   "url": "https://www.cbc.ca/news/politics/marie-philip-poulin-appointed-order-of-canada-9.7473676?cmp=rss",
-   "source": "CBC News",
-   "category": "Canada",
-   "date": "Thu, 31 Dec 2026 09:00:00 EST"
+   "date": "Thu, 31 Dec 2026 06:00:00 EST"
   },
   {
    "title": "Loved ones mourn nurse killed in stabbing at Ottawa mental health centre",
@@ -131,7 +131,7 @@
   },
   {
    "title": "Trump imposes 15% tariff on refined copper, starting Jan. 1",
-   "summary": "The tariff on refined copper is set to double to 30 per cent after one year. the announcement follows a national security probe into copper imports to determine if tariffs on the metal were necessary.",
+   "summary": "The tariff on refined copper is set to double to 30 per cent after one year. The announcement follows a national-security probe into copper imports to determine whether tariffs on the metal were necessary.",
    "url": "https://www.cbc.ca/news/business/trump-us-copper-tariff-9.7477981?cmp=rss",
    "source": "CBC News",
    "category": "Markets",
@@ -258,12 +258,20 @@
    "date": "Tue, 29 Dec 2026 01:44:59 GMT"
   },
   {
-   "title": "Man Utd have clicked under Pochettino - Mainoo",
-   "summary": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o",
+   "title": "Real Madrid agree to sign Gabriel on three-year deal",
+   "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
    "source": "BBC Sport",
    "category": "Sport",
-   "date": "Thu, 31 Dec 2026 12:00:37 GMT"
+   "date": "Thu, 31 Dec 2026 16:28:02 GMT"
+  },
+  {
+   "title": "Everton aiming to have new owners by summer 2027",
+   "summary": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo",
+   "source": "BBC Sport",
+   "category": "Sport",
+   "date": "Thu, 31 Dec 2026 17:01:59 GMT"
   },
   {
    "title": "Farke signs new Leeds deal until 2029",
@@ -272,14 +280,6 @@
    "source": "BBC Sport",
    "category": "Sport",
    "date": "Thu, 31 Dec 2026 13:59:50 GMT"
-  },
-  {
-   "title": "Arsenal's Dowman signs first professional contract",
-   "summary": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo",
-   "source": "BBC Sport",
-   "category": "Sport",
-   "date": "Thu, 31 Dec 2026 12:01:21 GMT"
   },
   {
    "title": "Tribe could have lost some sight in right eye without Christmas operation",
