@@ -1,6 +1,14 @@
 {
- "at": "2026-12-31T22:54:10.513Z",
+ "at": "2026-12-31T23:50:34.327Z",
  "items": [
+  {
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+   "source": "BBC News",
+   "category": "World",
+   "date": "Thu, 31 Dec 2026 23:49:15 GMT"
+  },
   {
    "title": "'The toughest year for Cubans' - BBC reports from Havana",
    "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
@@ -74,14 +82,6 @@
    "date": "Thu, 31 Dec 2026 10:52:37 GMT"
   },
   {
-   "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-   "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
-   "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro",
-   "source": "BBC News",
-   "category": "World",
-   "date": "Thu, 31 Dec 2026 10:11:44 GMT"
-  },
-  {
    "title": "White House plans tariff hike on Canadian automobiles, parts to 35%",
    "summary": "",
    "url": "https://www.cbc.ca/news/world/white-house-plans-tariffs-hike-on-canadian-automobiles-parts-to-35-9.7478575?cmp=rss",
@@ -98,12 +98,12 @@
    "date": "Thu, 31 Dec 2026 16:50:40 EST"
   },
   {
-   "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
-   "summary": "",
-   "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752?cmp=rss",
+   "title": "Technology minister says Alberta government 'moving at speed' to strengthen security after cyberattack",
+   "summary": "Alberta’s technology minister says his department is working to enhance and improve its security systems following a cyberattack earlier this month.",
+   "url": "https://www.cbc.ca/news/canada/edmonton/alberta-technology-minister-cybersecurity-breach-9.7478655?cmp=rss",
    "source": "CBC News",
    "category": "Canada",
-   "date": "Mon, 28 Dec 2026 09:02:46 EST"
+   "date": "Thu, 31 Dec 2026 18:41:11 EST"
   },
   {
    "title": "Neil Young teases new tour for smaller Canadian towns and cities",
@@ -114,6 +114,14 @@
    "date": "Thu, 31 Dec 2026 12:48:27 EST"
   },
   {
+   "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+   "summary": "",
+   "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752?cmp=rss",
+   "source": "CBC News",
+   "category": "Canada",
+   "date": "Mon, 28 Dec 2026 09:02:46 EST"
+  },
+  {
    "title": "Canadian bishop in U.K. offers Ukrainian refugees taste of home and peace",
    "summary": "Bishop Kenneth Nowakowski — the Ukrainian Catholic Bishop in Great Britain who just happens to be from North Battleford, Sask. — says Russian offensives have made his congregants tense this holiday season.",
    "url": "https://www.cbc.ca/news/world/canadian-ukrainian-bishop-in-london-uk-new-years-9.7478018?cmp=rss",
@@ -122,20 +130,20 @@
    "date": "Thu, 31 Dec 2026 14:02:19 EST"
   },
   {
-   "title": "Canadian stocks are beating Wall Street — until you factor in the weaker loonie",
-   "summary": "Oil shocks, rate hikes and an AI selloff reshaped markets in 2026 — leaving Canadians to weigh home-field advantage against global diversification in the new year.",
-   "url": "https://www.cbc.ca/news/business/2027-tsx-versus-us-stocks-9.7477454?cmp=rss",
-   "source": "CBC News",
-   "category": "Canada",
-   "date": "Thu, 31 Dec 2026 04:00:00 EST"
-  },
-  {
    "title": "White House plans tariffs hike on Canadian automobiles, parts to 35%",
-   "summary": "The announcement on New Year's Eve is beyond the current 25%, but not as high as the 50% Donald Trump had previously promised to enact on Jan. 1.",
+   "summary": "Trump plans to raise tariffs on Canadian vehicles from 25 to 35 per cent and extend them to auto parts. Carney calls the move 'entirely unjustified.' No start date has been set.",
    "url": "https://www.cbc.ca/news/world/white-house-plans-tariffs-hike-on-canadian-automobiles-parts-to-35-9.7478575?cmp=rss",
    "source": "CBC News",
    "category": "Markets",
    "date": "Thu, 31 Dec 2026 16:50:00 EST"
+  },
+  {
+   "title": "Canadian stocks are beating Wall Street — until you factor in the weaker loonie",
+   "summary": "Oil shocks, rate hikes and an AI selloff reshaped markets in 2026 — leaving Canadians to weigh home-field advantage against global diversification in the new year.",
+   "url": "https://www.cbc.ca/news/business/2027-tsx-versus-us-stocks-9.7477454?cmp=rss",
+   "source": "CBC News",
+   "category": "Markets",
+   "date": "Thu, 31 Dec 2026 04:00:00 EST"
   },
   {
    "title": "Trump imposes 15% tariff on refined copper, starting Jan. 1",
