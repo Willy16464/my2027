@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My 2027</title>
+<meta name="robots" content="noindex"><meta name="claude:search" content="A personal 2027 dashboard in a glossy Frutiger Aero style: sky-blue glass panels, bubbles and green hills. It tracks a stock and ETF portfolio from purchase prices with live prices, shows live world headlines and a daily market news log, and logs workouts, lifting PRs and runs with pace and records. It also has a calendar with recurring events, a reading list, local weather, a clock and a today summary.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&family=Varela+Round&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#06324f;--mut:#3b6784;--aqua:#0aa2e2;--deep:#05609e;--lime:#5cc22e;--up:#17923a;--down:#d33039;--line:rgba(255,255,255,.9);--sh:0 10px 30px rgba(0,70,130,.18)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:90px}
+body{margin:0;color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,sans-serif;overflow-x:clip;min-height:100vh;background:#8fd8f8}
+#sky{position:fixed;inset:0;z-index:-1;overflow:hidden;background:radial-gradient(circle at 86% 6%,#fff 0,rgba(255,255,255,.95) 3%,rgba(255,248,200,.55) 9%,transparent 26%),linear-gradient(180deg,#1f9fe0 0%,#5cc6f3 28%,#b4e6fb 55%,#e8f9ff 70%,#bfe993 83%,#6cc744 93%,#3fa22a 100%)}
+.bub{position:absolute;bottom:-140px;border-radius:50%;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.95) 0 7%,rgba(255,255,255,.3) 18%,rgba(170,230,255,.1) 52%,rgba(255,255,255,.6) 70%,rgba(255,255,255,0) 72%);animation:rise linear infinite}
+@keyframes rise{to{transform:translate(var(--dx),-120vh)}}
+h1,h2,h3,.disp{font-family:"Varela Round",system-ui,sans-serif;font-weight:400;margin:0;line-height:1.1}
+h1{font-size:clamp(28px,4vw,44px)}h2{font-size:21px;margin-bottom:12px}h3{font-size:17px}
+p{margin:0}
+a{color:var(--deep)}
+.glass{position:relative;background:linear-gradient(180deg,rgba(255,255,255,.86),rgba(255,255,255,.58));-webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5);border:1px solid var(--line);border-radius:20px;box-shadow:var(--sh),inset 0 1px 0 #fff}
+.glass::before{content:"";position:absolute;left:1px;right:1px;top:1px;height:46%;border-radius:19px 19px 50% 50%/19px 19px 18px 18px;background:linear-gradient(180deg,rgba(255,255,255,.75),rgba(255,255,255,0));pointer-events:none}
+.glass>*{position:relative}
+.card{padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.card h2{margin:0}
+.chead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.top{position:sticky;top:8px;z-index:20;margin:8px auto 0;max-width:1280px;width:calc(100% - 16px);display:flex;align-items:center;gap:12px;padding:8px 12px;border-radius:24px}
+.brand{display:flex;align-items:center;gap:10px;font:20px "Varela Round","Segoe UI",sans-serif;flex:none}
+.orb{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:radial-gradient(circle at 35% 28%,#fff 0 9%,#8ae6ff 28%,#0a8fd6 68%,#05609e);color:#fff;font:16px "Varela Round","Segoe UI",sans-serif;text-shadow:0 1px 2px rgba(0,0,0,.35);box-shadow:0 3px 8px rgba(0,90,160,.4),inset 0 -3px 6px rgba(0,40,90,.3)}
+#tabs{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}
+#tabs a{flex:none;padding:9px 15px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:800;font-size:15px}
+#tabs a:hover{background:rgba(255,255,255,.7)}
+#tabs a[aria-current]{color:#fff;background:linear-gradient(180deg,#a2e8ff 0,#2cb0ee 48%,#0786cf 52%,#16a3e8 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 3px 8px rgba(0,110,190,.35);text-shadow:0 1px 1px rgba(0,60,110,.5)}
+.pill{flex:none;font-size:13px;font-weight:800;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.7);color:var(--mut)}
+.pill.ok{background:linear-gradient(180deg,#d8f7c4,#a6e27d);color:#1f5e10}
+@media(max-width:700px){.brand b,#sync{display:none}}
+main{max-width:1280px;margin:0 auto;padding:16px 16px 60px}
+.view{display:none;gap:16px}.view.on{display:grid}
+.grid{display:grid;gap:16px}
+.ov{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;padding:6px 4px}
+.head h1{color:#fff;text-shadow:0 2px 0 rgba(0,90,150,.25),0 6px 18px rgba(0,80,150,.35)}
+.head .sub{color:#fff;font-weight:700;text-shadow:0 1px 4px rgba(0,70,130,.5)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px}
+.stat{padding:14px 18px}
+.stat b{display:block;font:clamp(24px,3vw,32px)/1.15 "Varela Round","Segoe UI",sans-serif;font-weight:400;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:var(--mut);font-weight:800}
+.up{color:var(--up)}.down{color:var(--down)}
+.muted{color:var(--mut);font-size:14px}
+.err{color:var(--down);font-size:14px;font-weight:700}
+.btn{font:800 15px "Nunito Sans",sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(0,90,150,.35);color:#fff;cursor:pointer;background:linear-gradient(180deg,#a8eaff 0,#38b6ef 47%,#0a8fd6 53%,#28aff0 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 3px 10px rgba(0,110,190,.3);text-shadow:0 1px 1px rgba(0,60,110,.5);white-space:nowrap}
+.btn:hover{filter:brightness(1.07)}.btn:active{transform:translateY(1px)}
+.btn.green{border-color:rgba(40,110,10,.35);background:linear-gradient(180deg,#d4f7a8 0,#86d74c 47%,#4fae1e 53%,#7acb3e 100%);text-shadow:0 1px 1px rgba(30,80,10,.5)}
+.btn.ghost{color:var(--ink);text-shadow:none;background:linear-gradient(180deg,#fff 0,#f1faff 50%,#dcf1fb 51%,#eef9ff 100%);border-color:rgba(0,100,160,.22)}
+.btn.red{color:#fff;border-color:rgba(150,20,20,.35);background:linear-gradient(180deg,#ffb4b4 0,#ef5a5a 47%,#cf2f36 53%,#e8494f 100%)}
+.btn.sm{min-height:36px;padding:0 13px;font-size:14px}
+.btn[disabled]{opacity:.6;cursor:wait}
+.lnk{background:none;border:0;padding:6px 4px;font:800 14px "Nunito Sans","Segoe UI",sans-serif;color:var(--deep);cursor:pointer;min-height:36px}
+:focus-visible{outline:3px solid #ff9f1c;outline-offset:2px}
+input,select,textarea{font:16px "Nunito Sans",sans-serif;color:var(--ink);min-height:44px;padding:8px 12px;border-radius:12px;border:1px solid rgba(0,100,160,.25);background:linear-gradient(180deg,#f2faff,#fff);box-shadow:inset 0 2px 4px rgba(0,60,110,.08);width:100%}
+textarea{min-height:70px;resize:vertical}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;align-items:end}
+.form .wide{grid-column:1/-1}
+.form .acts{display:flex;gap:8px;flex-wrap:wrap}
+label{display:grid;gap:4px;font-size:13px;font-weight:800;color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--mut);padding:8px;border-bottom:1px solid rgba(0,100,160,.18);white-space:nowrap}
+td{padding:9px 8px;border-bottom:1px solid rgba(0,100,160,.1);vertical-align:middle}
+.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.hl td{background:rgba(10,162,226,.1)}
+.scroll{overflow-x:auto}
+.rowacts{white-space:nowrap;text-align:right}
+.tk{font:17px "Varela Round","Segoe UI",sans-serif}.tk small{display:block;font:12px "Nunito Sans","Segoe UI",sans-serif;color:var(--mut)}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) auto;gap:24px;align-items:center;padding:30px 30px 70px;min-height:clamp(340px,50vh,480px);overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,.12))}
+.hero>*{z-index:1}
+.hero .hills{position:absolute;z-index:0;left:0;bottom:0;width:100%;height:42%}
+@media(max-width:900px){.hero{grid-template-columns:1fr}}
+.clock{white-space:nowrap;font:clamp(70px,11vw,128px)/.95 "Varela Round","Segoe UI",sans-serif;color:#fff;letter-spacing:-.02em;text-shadow:0 2px 0 rgba(0,90,150,.22),0 10px 26px rgba(0,80,160,.4);font-variant-numeric:tabular-nums}
+.clock small{font-size:.32em;margin-left:.15em;opacity:.85}
+#dateLine{font:clamp(20px,2.4vw,26px) "Varela Round","Segoe UI",sans-serif;color:#fff;text-shadow:0 1px 6px rgba(0,70,140,.45);margin:6px 0 16px}
+.today{list-style:none;margin:0;padding:12px 16px;display:grid;gap:6px;border-radius:16px;background:rgba(255,255,255,.78);box-shadow:var(--sh);font-weight:700}
+.today li{display:flex;gap:10px;align-items:baseline}
+.today li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 15%,#3cc0f5 50%,#0786cf);transform:translateY(1px)}
+.wx{padding:18px 20px;border-radius:20px;background:linear-gradient(180deg,rgba(255,255,255,.82),rgba(255,255,255,.5));box-shadow:var(--sh);display:grid;gap:8px}
+.wxmain{display:flex;align-items:center;gap:14px}
+.wxmain svg{width:84px;height:84px;flex:none}
+.temp{font:52px/1 "Varela Round","Segoe UI",sans-serif}
+.ringbox{display:grid;justify-items:center;gap:4px;color:#fff;text-align:center;text-shadow:0 1px 5px rgba(0,70,140,.5);font-weight:800}
+.ringbox svg{width:150px;height:150px;filter:drop-shadow(0 6px 14px rgba(0,80,150,.3))}
+/* charts */
+svg.chart{width:100%;height:230px;display:block}
+svg.spark{width:100%;height:70px;display:block}
+.chart text{font:12px "Nunito Sans","Segoe UI",sans-serif;fill:var(--mut)}
+.alloc{display:grid;grid-template-columns:170px minmax(0,1fr);gap:16px;align-items:center}
+@media(max-width:480px){.alloc{grid-template-columns:1fr;justify-items:center}}
+.legend{display:grid;gap:4px;width:100%}
+.legend button{display:flex;align-items:center;gap:8px;width:100%;background:none;border:0;border-radius:10px;padding:6px 8px;font:700 15px "Nunito Sans","Segoe UI",sans-serif;color:var(--ink);cursor:pointer;min-height:36px}
+.legend button:hover,.legend button.on{background:rgba(10,162,226,.12)}
+.legend i{width:14px;height:14px;border-radius:50%;flex:none}
+.legend span{margin-left:auto;font-variant-numeric:tabular-nums;color:var(--mut)}
+.bars{display:flex;align-items:flex-end;gap:6px;height:170px;padding-top:20px}
+.bars div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;gap:4px;font-size:12px;color:var(--mut)}
+.bars i{display:block;width:100%;border-radius:8px 8px 3px 3px;background:linear-gradient(90deg,#33b4ef,#9be6ff 40%,#18a0e6 60%,#0a85cc);min-height:3px;position:relative}
+.bars b{font-size:12px;color:var(--ink)}
+.prog{height:16px;border-radius:999px;background:rgba(0,100,160,.12);overflow:hidden;box-shadow:inset 0 2px 4px rgba(0,60,110,.15)}
+.prog i{display:block;height:100%;border-radius:999px;background:linear-gradient(180deg,#d4f7a8,#6cc63a 50%,#4aa61c 51%,#7dd248)}
+.heat{display:grid;grid-template-rows:repeat(7,13px);grid-auto-flow:column;grid-auto-columns:13px;gap:3px;padding:4px 0}
+.heat i{border-radius:3px;background:rgba(0,100,160,.1)}
+.heat i.x{background:none}.heat i.l1{background:#a9e88a}.heat i.l2{background:#5cc22e}.heat i.l3{background:#2a8f16}.heat i.t{outline:2px solid var(--aqua)}
+/* news */
+.marq{overflow:hidden;white-space:nowrap;border-radius:999px;padding:10px 0;background:linear-gradient(180deg,#38b6ef,#0786cf 50%,#05609e 51%,#0a85cc);color:#fff;font-weight:700;box-shadow:var(--sh)}
+.marq .tr{display:inline-flex;gap:46px;padding-left:24px;animation:marq 90s linear infinite}
+.marq:hover .tr{animation-play-state:paused}
+.marq a{color:#fff;text-decoration:none}
+@keyframes marq{to{transform:translateX(-50%)}}
+.lead{padding:26px 28px;display:grid;gap:10px;background:linear-gradient(160deg,rgba(255,255,255,.92),rgba(220,244,255,.7))}
+.lead h2{font-size:clamp(26px,3.6vw,40px);margin:0}
+.lead p{font-size:18px;max-width:70ch}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chipbtn{min-height:38px;padding:0 14px;border-radius:999px;border:1px solid rgba(0,100,160,.2);background:rgba(255,255,255,.8);font:800 14px "Nunito Sans","Segoe UI",sans-serif;color:var(--ink);cursor:pointer}
+.chipbtn.on{color:#fff;background:linear-gradient(180deg,#a2e8ff 0,#2cb0ee 48%,#0786cf 52%,#16a3e8 100%);border-color:transparent}
+.nlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.nitem{padding:14px 16px;display:grid;gap:6px;align-content:start}
+.nitem h3 a{color:var(--ink);text-decoration:none}.nitem h3 a:hover{text-decoration:underline}
+.meta{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--mut);font-weight:700;flex-wrap:wrap}
+.cat{padding:1px 8px;border-radius:999px;background:rgba(10,162,226,.14);color:var(--deep)}
+.star{margin-left:auto;background:none;border:0;font-size:22px;cursor:pointer;color:#9bb6c8;min-width:40px;min-height:40px}
+.star.on{color:#f2a20f}
+/* log */
+.entry{padding:18px 20px;display:grid;gap:10px}
+.moves{display:flex;flex-wrap:wrap;gap:8px}
+.move{padding:6px 12px;border-radius:12px;background:rgba(255,255,255,.75);font-weight:800;font-size:14px;box-shadow:inset 0 1px 0 #fff,0 1px 3px rgba(0,60,110,.12)}
+.move span{margin-left:6px}
+.entry ul{margin:0;padding-left:20px;display:grid;gap:4px}
+details.entry>summary{cursor:pointer;list-style:none;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+details.entry>summary::-webkit-details-marker{display:none}
+/* training */
+.prs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:12px}
+.prs>.empty{grid-column:1/-1}
+.pr{padding:14px 16px;border-radius:16px;background:linear-gradient(180deg,#fff,#e5f6fd);box-shadow:inset 0 1px 0 #fff,0 3px 10px rgba(0,80,140,.12);display:grid;gap:2px}
+.pr b{font:28px "Varela Round","Segoe UI",sans-serif;font-weight:400}
+.pr.new{background:linear-gradient(180deg,#f3ffe6,#c6f0a0);animation:glow 1.6s ease-in-out 3}
+@keyframes glow{50%{box-shadow:0 0 0 6px rgba(92,194,46,.35),0 3px 10px rgba(0,80,140,.12)}}
+.badge{justify-self:start;font-size:12px;font-weight:800;color:#fff;padding:1px 8px;border-radius:999px;background:linear-gradient(180deg,#9be05f,#3f9e1a)}
+/* calendar */
+.calwrap{display:grid;gap:16px;grid-template-columns:minmax(0,2.2fr) minmax(min(100%,280px),1fr)}
+@media(max-width:900px){.calwrap{grid-template-columns:1fr}}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.dow{font-size:13px;font-weight:800;color:var(--mut);text-align:center}
+.day{min-height:96px;padding:6px;border-radius:12px;background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.95);cursor:pointer;text-align:left;font:inherit;color:inherit;display:flex;flex-direction:column;gap:3px;overflow:hidden}
+.day:hover{background:rgba(255,255,255,.9)}
+.day.out{opacity:.45}.day.today{box-shadow:inset 0 0 0 2px var(--aqua)}.day.sel{background:linear-gradient(180deg,#e4f7ff,#b9e7fd)}
+.dn{font-weight:800;font-size:14px}
+.chip{font-size:12px;font-weight:700;padding:1px 6px;border-radius:6px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.more,.tdot{font-size:11px;font-weight:800;color:var(--mut)}
+.tdot{color:#2a8f16}
+@media(max-width:600px){.day{min-height:58px;padding:4px}.chip{font-size:0;height:6px;padding:0}.tdot{font-size:0;width:8px;height:8px;border-radius:50%;background:#5cc22e}.more{font-size:10px}}
+.agenda{display:grid;gap:8px}
+.ag{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.7);border:0;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;min-height:44px}
+.ag i{width:10px;align-self:stretch;border-radius:6px;flex:none}
+.ag small{color:var(--mut);font-weight:700;display:block}
+.swatches{display:flex;gap:8px;flex-wrap:wrap}
+.swatches label{display:block;cursor:pointer}
+.swatches input{position:absolute;opacity:0;width:1px;height:1px}
+.swatches span{display:block;width:34px;height:34px;border-radius:50%;box-shadow:inset 0 -3px 6px rgba(0,0,0,.2),inset 0 3px 4px rgba(255,255,255,.6)}
+.swatches input:checked+span{outline:3px solid var(--ink);outline-offset:2px}
+.swatches input:focus-visible+span{outline:3px solid #ff9f1c;outline-offset:2px}
+/* books */
+.books{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:12px}
+.book{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;padding:14px;align-items:start}
+.cover{height:92px;border-radius:6px 10px 10px 6px;display:grid;place-items:center;color:#fff;font:22px "Varela Round","Segoe UI",sans-serif;text-shadow:0 1px 3px rgba(0,0,0,.35);box-shadow:inset 6px 0 0 rgba(0,0,0,.15),inset 0 2px 0 rgba(255,255,255,.5),0 4px 10px rgba(0,60,110,.25)}
+.stars{color:#f2a20f;letter-spacing:1px}
+dialog{border:0;padding:0;background:transparent;width:min(560px,94vw);color:var(--ink)}
+dialog::backdrop{background:rgba(0,60,110,.35);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+dialog .glass{padding:22px;display:grid;gap:14px;background:linear-gradient(180deg,rgba(255,255,255,.97),rgba(235,248,255,.94))}
+#toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:50;display:grid;gap:8px;width:min(460px,92vw)}
+.toast{display:flex;align-items:center;gap:12px;padding:10px 12px 10px 18px;border-radius:16px;color:#fff;font-weight:800;background:linear-gradient(180deg,#2d9fdc,#05609e);box-shadow:0 8px 24px rgba(0,50,100,.35)}
+.toast.win{background:linear-gradient(180deg,#7fd24a,#2f8f14)}
+.toast span{flex:1}
+.toast button{background:rgba(255,255,255,.25);border:0;color:#fff;font:800 14px "Nunito Sans","Segoe UI",sans-serif;border-radius:999px;padding:0 14px;min-height:36px;cursor:pointer}
+.empty{padding:14px;border-radius:14px;background:rgba(255,255,255,.55);color:var(--mut);font-weight:700}
+.ovl{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.ovl b{font:34px "Varela Round","Segoe UI",sans-serif;font-weight:400}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+
+<header class="top glass">
+  <div class="brand"><span class="orb">27</span><b>My 2027</b></div>
+  <nav id="tabs" aria-label="Sections">
+    <a href="#overview">Overview</a><a href="#portfolio">Portfolio</a><a href="#news">News</a><a href="#markets">Market log</a><a href="#training">Training</a><a href="#calendar">Calendar</a><a href="#books">Books</a>
+  </nav>
+  <span id="sync" class="pill ok">Saved on this device</span>
+</header>
+
+<main>
+<!-- OVERVIEW -->
+<section id="v-overview" class="view on">
+  <div class="hero glass">
+    <svg class="hills" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="hg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b6ef7c"/><stop offset="1" stop-color="#4fb02a"/></linearGradient>
+        <linearGradient id="hg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fdd58"/><stop offset="1" stop-color="#2f8f17"/></linearGradient>
+        <linearGradient id="hw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bff0ff"/><stop offset="1" stop-color="#2aa6e6"/></linearGradient>
+      </defs>
+      <path d="M0 120 C200 40 380 60 560 110 S900 60 1200 90 V200 H0Z" fill="url(#hg1)" opacity=".9"/>
+      <path d="M0 160 C240 100 420 120 640 150 S1000 110 1200 140 V200 H0Z" fill="url(#hg2)"/>
+      <path d="M760 200 C820 170 980 168 1080 200Z" fill="url(#hw)" opacity=".9"/>
+      <path d="M0 120 C200 40 380 60 560 110 S900 60 1200 90" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3"/>
+    </svg>
+    <div>
+      <div id="clock" class="clock" aria-live="off">--:--</div>
+      <div id="dateLine"></div>
+      <ul id="todayList" class="today" aria-label="Today summary"></ul>
+    </div>
+    <div class="wx" id="wxBox">
+      <div class="chead"><h3>Weather</h3><span><button class="lnk" type="button" id="wxRefresh">Refresh</button><button class="lnk" type="button" id="wxChange">Change city</button></span></div>
+      <div id="wxBody"></div>
+      <form id="cityForm" class="form" hidden>
+        <label>Your city<input id="cityIn" placeholder="e.g. Manchester, UK" autocomplete="address-level2"></label>
+        <button class="btn sm" type="submit">Save city</button>
+      </form>
+    </div>
+    <div class="ringbox">
+      <svg viewBox="0 0 140 140" id="ring" aria-hidden="true"></svg>
+      <div id="ringTxt"></div>
+    </div>
+  </div>
+  <div class="grid ov">
+    <article class="glass card" id="ovPort"></article>
+    <article class="glass card" id="ovNews"></article>
+    <article class="glass card" id="ovCal"></article>
+    <article class="glass card" id="ovTrain"></article>
+    <article class="glass card" id="ovLog"></article>
+    <article class="glass card" id="ovBooks"></article>
+  </div>
+  <article class="glass card" id="settings">
+    <h2>Settings and backup</h2>
+    <form id="keyForm" class="form">
+      <label>Stock-price key (Alpha Vantage)<input id="avKeyIn" class="live" autocomplete="off" spellcheck="false" placeholder="Paste your free key"></label>
+      <div class="acts"><button class="btn sm" type="submit">Save key</button></div>
+    </form>
+    <p class="muted" id="avInfo"></p>
+    <p class="muted">Everything you add is saved in this browser on this device. To move it to another phone or computer, copy the backup code here and paste it there.</p>
+    <div class="chips"><button class="btn ghost sm" type="button" id="copyBackup">Copy backup code</button><button class="btn ghost sm" type="button" id="copyLink">Copy setup link</button></div>
+    <label>Restore from a backup code<textarea id="restoreIn" class="live" placeholder="Paste a backup code"></textarea></label>
+    <div class="chips"><button class="btn sm" type="button" id="restoreBtn">Restore</button></div>
+  </article>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="v-portfolio" class="view">
+  <div class="head"><div><h1 id="pfTitle">Portfolio</h1><p class="sub" id="pfAsOf"></p></div><button class="btn" type="button" id="pfRefresh">Refresh prices</button></div>
+  <p class="err" id="pfErr" hidden></p>
+  <div class="chips" id="pfBase" style="align-items:center"></div>
+  <div class="stats" id="pfStats"></div>
+  <article class="glass card">
+    <h2>Investing goals for 2027</h2>
+    <div id="goalList" class="prs"></div>
+    <form id="gForm" class="form">
+      <input type="hidden" id="gId">
+      <label>Goal type<select id="gKind"><option value="value">Portfolio worth (by end of 2027)</option><option value="contrib">New money invested in 2027</option><option value="return">Return in 2027 (%)</option><option value="custom">Something else (I update it)</option></select></label>
+      <label>Name<input id="gTitle" placeholder="e.g. Reach $40k"></label>
+      <label id="gTargetL">Target<input id="gTarget" type="number" step="any" min="0" required></label>
+      <label id="gProgL" hidden>Progress so far<input id="gProg" type="number" step="any"></label>
+      <div class="acts"><button class="btn green" type="submit" id="gSubmit">Add goal</button><button class="btn ghost" type="button" id="gCancel" hidden>Cancel</button></div>
+    </form>
+    <p class="muted">Portfolio, new-money and return goals track themselves from your holdings. Money targets use the currency your totals are shown in.</p>
+  </article>
+  <div class="grid two">
+    <article class="glass card"><h2>Value over time</h2><svg id="pfChart" class="chart" role="img" aria-label="Portfolio value over time"></svg><p class="muted">One point is saved each day the prices refresh.</p></article>
+    <article class="glass card"><h2>Allocation</h2><div id="pfAlloc" class="alloc"></div></article>
+  </div>
+  <article class="glass card"><div class="chead"><h2>Holdings</h2><button class="lnk" type="button" id="pfClear" hidden>Show all</button></div><div class="scroll"><table id="pfTable"></table></div></article>
+  <article class="glass card">
+    <h2 id="hTitle">Add a purchase</h2>
+    <form id="hForm" class="form">
+      <input type="hidden" id="hId">
+      <label>Ticker<input id="hTicker" required placeholder="e.g. VOO" autocapitalize="characters" maxlength="12"></label>
+      <label>Shares<input id="hShares" type="number" step="any" min="0" required placeholder="10"></label>
+      <label>Currency<select id="hCur"><option value="USD">USD (US-listed)</option><option value="CAD">CAD (Toronto, TSX)</option></select></label>
+      <label>Amount<input id="hPrice" type="number" step="any" min="0" required placeholder="450.00"></label>
+      <label>The amount is<select id="hMode"><option value="total">Total I paid</option><option value="each">Price per share</option></select></label>
+      <label>Date bought<input id="hDate" type="date"></label>
+      <div class="acts"><button class="btn green" type="submit" id="hSubmit">Add purchase</button><button class="btn ghost" type="button" id="hCancel" hidden>Cancel</button></div>
+    </form>
+    <p class="muted">Each purchase is its own row, so buying the same ticker twice at different prices tracks both. Prices update by themselves every 30 minutes while the page is open.</p>
+  </article>
+</section>
+
+<!-- NEWS -->
+<section id="v-news" class="view">
+  <div class="head"><div><h1>World news</h1><p class="sub" id="newsAsOf"></p></div><button class="btn" type="button" id="newsRefresh">Refresh headlines</button></div>
+  <p class="err" id="newsErr" hidden></p>
+  <div class="marq" id="marq" aria-label="Headline ticker"></div>
+  <article class="glass lead" id="newsLead"></article>
+  <div class="chips" id="newsCats"></div>
+  <div class="nlist" id="newsList"></div>
+</section>
+
+<!-- MARKET LOG -->
+<section id="v-markets" class="view">
+  <div class="head"><div><h1>Daily market log</h1><p class="sub">Each day's top business headlines and how your holdings moved, saved automatically.</p></div><button class="btn" type="button" id="briefRefresh">Update today's log</button></div>
+  <p class="err" id="briefErr" hidden></p>
+  <div id="logList" class="grid"></div>
+</section>
+
+<!-- TRAINING -->
+<section id="v-training" class="view">
+  <div class="head"><div><h1 id="trTitle">Training</h1><p class="sub" id="trSub"></p></div></div>
+  <div class="stats" id="trStats"></div>
+  <article class="glass card">
+    <div class="chead"><h2>Distance goal for 2027</h2><label style="grid-auto-flow:column;align-items:center">Goal (km)<input id="kmGoal" class="live" type="number" min="1" style="width:110px"></label></div>
+    <div class="prog"><i id="kmBar"></i></div><p class="muted" id="kmTxt"></p>
+  </article>
+  <div class="grid two">
+    <article class="glass card">
+      <h2 id="runTitle">Log a run</h2>
+      <form id="runForm" class="form">
+        <input type="hidden" id="rId">
+        <label>Date<input id="rDate" type="date" required></label>
+        <label>Distance (km)<input id="rDist" type="number" step="0.01" min="0.1" required placeholder="5.00"></label>
+        <label>Time (h:mm:ss or mm:ss)<input id="rTime" required placeholder="24:30" inputmode="numeric"></label>
+        <label>Type<select id="rType"><option>Easy</option><option>Tempo</option><option>Long</option><option>Intervals</option><option>Race</option><option>Trail</option></select></label>
+        <label class="wide">Notes<input id="rNotes" placeholder="How did it feel?"></label>
+        <div class="acts"><button class="btn green" type="submit" id="rSubmit">Save run</button><button class="btn ghost" type="button" id="rCancel" hidden>Cancel</button></div>
+      </form>
+    </article>
+    <article class="glass card">
+      <h2 id="liftTitle">Log a lift</h2>
+      <form id="liftForm" class="form">
+        <input type="hidden" id="lId">
+        <label>Date<input id="lDate" type="date" required></label>
+        <label>Exercise<input id="lEx" list="exList" required placeholder="Bench press"></label>
+        <label>Weight (lbs)<input id="lW" type="number" step="any" min="0" required placeholder="185"></label>
+        <label>Reps<input id="lReps" type="number" min="1" step="1" required placeholder="5"></label>
+        <label>Sets<input id="lSets" type="number" min="1" step="1" value="1"></label>
+        <div class="acts"><button class="btn green" type="submit" id="lSubmit">Save lift</button><button class="btn ghost" type="button" id="lCancel" hidden>Cancel</button></div>
+      </form>
+      <datalist id="exList"></datalist>
+    </article>
+  </div>
+  <article class="glass card"><h2>Personal records: lifts</h2><div id="prBoard" class="prs"></div><p class="muted">Ranked by estimated one-rep max (weight × (1 + reps ÷ 30)).</p></article>
+  <article class="glass card"><h2>Run records</h2><div id="runRecs" class="prs"></div></article>
+  <div class="grid two">
+    <article class="glass card"><h2>Kilometres per week</h2><div id="weekBars" class="bars"></div></article>
+    <article class="glass card"><h2>Pace trend</h2><svg id="paceChart" class="chart" role="img" aria-label="Pace per run over time"></svg><p class="muted">Higher on the chart is faster.</p></article>
+  </div>
+  <article class="glass card"><h2>2027 training days</h2><div class="scroll"><div id="heat" class="heat"></div></div><p class="muted">Light green: lifting. Green: a run. Dark green: a run of 10 km or more, or a run and a lift on one day.</p></article>
+  <div class="grid two">
+    <article class="glass card"><h2>Recent runs</h2><div class="scroll"><table id="runTable"></table></div></article>
+    <article class="glass card"><h2>Recent lifts</h2><div class="scroll"><table id="liftTable"></table></div></article>
+  </div>
+</section>
+
+<!-- CALENDAR -->
+<section id="v-calendar" class="view">
+  <div class="head"><h1 id="calTitle">Calendar</h1>
+    <div class="chips"><button class="btn ghost sm" type="button" id="calPrev" aria-label="Previous month">‹ Prev</button><button class="btn ghost sm" type="button" id="calToday">Today</button><button class="btn ghost sm" type="button" id="calNext" aria-label="Next month">Next ›</button><button class="btn green sm" type="button" id="calAdd">New event</button></div>
+  </div>
+  <div class="calwrap">
+    <article class="glass card"><div class="cal" id="calGrid"></div><p class="muted">Click a day to see it, double-click to add an event. Runs and lifts appear on their days automatically.</p></article>
+    <article class="glass card" id="dayPanel"></article>
+  </div>
+</section>
+
+<!-- BOOKS -->
+<section id="v-books" class="view">
+  <div class="head"><div><h1 id="bkTitle">Books</h1><p class="sub" id="bkSub"></p></div></div>
+  <article class="glass card">
+    <div class="chead"><h2>Reading goal for 2027</h2><label style="grid-auto-flow:column;align-items:center">Goal (books)<input id="bookGoal" class="live" type="number" min="1" style="width:100px"></label></div>
+    <div class="prog"><i id="bkBar"></i></div>
+  </article>
+  <article class="glass card">
+    <h2 id="bTitle">Add a book</h2>
+    <form id="bookForm" class="form">
+      <input type="hidden" id="bId">
+      <label>Title<input id="bName" required></label>
+      <label>Author<input id="bAuthor"></label>
+      <label>Status<select id="bStatus"><option value="finished">Finished</option><option value="reading">Reading now</option><option value="want">Want to read</option></select></label>
+      <label>Date finished<input id="bDate" type="date"></label>
+      <label>Rating<select id="bRating"><option value="0">None</option><option value="5">★★★★★</option><option value="4">★★★★</option><option value="3">★★★</option><option value="2">★★</option><option value="1">★</option></select></label>
+      <label>Pages<input id="bPages" type="number" min="1"></label>
+      <label class="wide">Notes<input id="bNotes" placeholder="What stuck with you?"></label>
+      <div class="acts"><button class="btn green" type="submit" id="bSubmit">Add book</button><button class="btn ghost" type="button" id="bCancel" hidden>Cancel</button></div>
+    </form>
+  </article>
+  <div class="chips" id="bookFilters"></div>
+  <div class="books" id="bookList"></div>
+</section>
+</main>
+
+<dialog id="evDlg">
+  <form id="evForm" class="glass" method="dialog">
+    <h2 id="evDlgTitle">New event</h2>
+    <input type="hidden" id="evId">
+    <div class="form">
+      <label class="wide">Title<input id="evTitle" required placeholder="Dentist, gym, dinner…"></label>
+      <label>Date<input id="evDate" type="date" required></label>
+      <label>Starts (optional)<input id="evTime" type="time"></label>
+      <label>Ends (optional)<input id="evEnd" type="time"></label>
+      <label>Repeats<select id="evRep"><option value="none">Does not repeat</option><option value="daily">Every day</option><option value="weekdays">Every weekday (Mon–Fri)</option><option value="weekly">Every week</option><option value="biweekly">Every 2 weeks</option><option value="monthly">Every month</option><option value="yearly">Every year</option></select></label>
+      <label>Repeat until (optional)<input id="evUntil" type="date"></label>
+      <div class="wide"><span class="muted" style="font-weight:800">Colour</span>
+        <div class="swatches" id="evColors"></div></div>
+      <label class="wide">Notes<textarea id="evNotes"></textarea></label>
+    </div>
+    <div class="chips">
+      <button class="btn green" type="submit">Save</button>
+      <button class="btn ghost" type="button" id="evCancel">Cancel</button>
+      <button class="btn red" type="button" id="evDelOne" hidden>Delete this day only</button>
+      <button class="btn red" type="button" id="evDel" hidden>Delete</button>
+    </div>
+  </form>
+</dialog>
+
+<div id="toast" aria-live="polite"></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>typeof u==='string'&&/^https:\/\//i.test(u)?u:'';
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const parseD=s=>{const [y,m,d]=String(s).split('-').map(Number);return new Date(y,(m||1)-1,d||1)};
+const today=()=>ymd(new Date());
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const num=v=>typeof v==='number'&&isFinite(v)?v:(typeof v==='string'&&v.trim()!==''&&isFinite(+v)?+v:null);
+const money=(n,d=2,c)=>n==null||isNaN(n)?'—':new Intl.NumberFormat(undefined,{style:'currency',currency:c||(S.settings?.base)||'CAD',currencyDisplay:'narrowSymbol',minimumFractionDigits:d,maximumFractionDigits:d}).format(n)+((c||S.settings?.base||'CAD')==='CAD'?'':' US');
+const pct=n=>(n!=null&&Math.abs(n)<0.005&&(n=0),n==null||isNaN(n)?'—':(n>0?'+':n<0?'−':'')+Math.abs(n).toFixed(2)+'%');
+const sgn=n=>n>0?'up':n<0?'down':'';
+const signMoney=(n,c)=>(n!=null&&Math.abs(n)<0.005&&(n=0),n==null?'—':(n>0?'+':n<0?'−':'')+money(Math.abs(n),2,c));
+const fmtDay=s=>parseD(s).toLocaleDateString([], {weekday:'short',day:'numeric',month:'short'});
+const fmtDayY=s=>parseD(s).toLocaleDateString([], {day:'numeric',month:'short',year:'numeric'});
+const ago=t=>{if(!t)return'';const m=Math.round((Date.now()-t)/6e4);return m<1?'just now':m<60?`${m} min ago`:m<1440?`${Math.round(m/60)} h ago`:`${Math.round(m/1440)} days ago`};
+const parseTime=s=>{const p=String(s).trim().split(':').map(x=>x.trim());if(p.some(x=>x===''||isNaN(+x)))return null;let t=0;for(const x of p)t=t*60+ +x;return p.length>=2&&p.length<=3&&t>0?t:null};
+const fmtDur=t=>{t=Math.round(t);const h=Math.floor(t/3600),m=Math.floor(t%3600/60),s=t%60;return h?`${h}:${pad(m)}:${pad(s)}`:`${m}:${pad(s)}`};
+const fmtPace=s=>s?`${Math.floor(s/60)}:${pad(Math.round(s%60)%60)} /km`:'—';
+const COL={aqua:'#0a9be0',green:'#3aa81f',orange:'#ef8a10',pink:'#e2468f',purple:'#7a5bd6',teal:'#11a89a'};
+const PAL=['#0a9be0','#5cc22e','#1fc0c9','#f0a020','#6a7bea','#e2468f','#2f6fb5','#9bd13a','#11a89a','#ef6b3a'];
+
+/* ---------- storage: claude db (synced) with this-device fallback ---------- */
+const LISTS=['holdings','lifts','runs','books','events','finlog','snaps','saved','goals'];
+const METAS=['settings','quotes','news','weather'];
+const LS='my2027:';
+const lsGet=(k,d)=>{try{const v=localStorage.getItem(LS+k);return v?JSON.parse(v):d}catch(e){return d}};
+const lsSet=(k,v)=>{try{localStorage.setItem(LS+k,JSON.stringify(v))}catch(e){}};
+const S={status:{}};
+LISTS.forEach(k=>S[k]=lsGet(k,[]));
+S.settings=Object.assign({city:'',kmGoal:500,bookGoal:24,base:'CAD'},lsGet('settings',{}));
+S.quotes=lsGet('quotes',{});S.news=lsGet('news',null);S.weather=lsGet('weather',null);
+let db=null,base='';
+const setSync=(t,ok)=>{const e=$('#sync');e.textContent=t;e.classList.toggle('ok',!!ok)};
+const clean=o=>JSON.parse(JSON.stringify(o));
+async function dbPut(k,it){if(!db)return;const {id,...r}=it;await db.doc(`${base}/${k}/${id}`).set(clean(r))}
+async function save(k,it){const i=S[k].findIndex(x=>x.id===it.id);if(i>=0)S[k][i]=it;else S[k].push(it);lsSet(k,S[k]);render();try{await dbPut(k,it)}catch(e){toast('Not synced yet: kept on this device')}}
+async function remove(k,id,label){const it=S[k].find(x=>x.id===id);if(!it)return;S[k]=S[k].filter(x=>x.id!==id);lsSet(k,S[k]);render();toast(`${label||'Item'} deleted`,()=>save(k,it));try{if(db)await db.doc(`${base}/${k}/${id}`).delete()}catch(e){}}
+async function saveMeta(m){lsSet(m,S[m]);try{if(db)await db.doc(`${base}/meta/${m}`).set({json:JSON.stringify(S[m])})}catch(e){}}
+/* ---------- live data: direct free sources ---------- */
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function getJSON(u,ms=15000){const c=new AbortController(),t=setTimeout(()=>c.abort(),ms);try{const r=await fetch(u,{cache:'no-store',signal:c.signal});if(!r.ok)throw{code:'http',status:r.status};return await r.json()}finally{clearTimeout(t)}}
+async function siteNews(){const j=await getJSON('news.json?t='+Date.now(),10000);if(!Array.isArray(j.items)||!j.items.length)throw{code:'bad'};return j.items.map(i=>({title:String(i.title||''),summary:String(i.summary||''),source:String(i.source||''),url:safeUrl(i.url),category:String(i.category||'World')}))}
+const strip=s=>{try{return(new DOMParser().parseFromString(String(s||''),'text/html').body.textContent||'').trim()}catch(e){return String(s||'')}};
+const busy={};
+function st(k,v){S.status[k]=v;render()}
+const avKey=()=>String(S.settings.avKey||'').trim();
+function avCount(){const d=today(),c=lsGet('avcount',{d,n:0});return c.d===d?c:{d,n:0}}
+function avBump(){const c=avCount();c.n++;lsSet('avcount',c)}
+
+async function refreshFx(){try{const j=await getJSON('https://api.frankfurter.dev/v1/latest?base=USD&symbols=CAD');const r=num(j?.rates?.CAD);if(r){S.quotes._fx={usdcad:r,at:Date.now()};saveMeta('quotes')}}catch(e){}}
+
+/* Alpha Vantage free key: 25 lookups a day, 1 a second. Each ticker is refreshed at most every 4 hours unless forced. */
+async function refreshPrices(force){
+  const t=[...new Set(S.holdings.map(h=>h.ticker))];if(!t.length||busy.prices)return;
+  if(!avKey()){st('prices',{err:'Add your free stock-price key in Settings (bottom of the Overview tab).'});return}
+  busy.prices=1;st('prices',{busy:true});
+  await refreshFx();
+  let err='';
+  const order=t.sort((a,b)=>(S.quotes[a]?.at||0)-(S.quotes[b]?.at||0));
+  for(const k of order){
+    if(!force&&!stale(S.quotes[k]?.at,240))continue;
+    if(avCount().n>=25){err='The free price key allows 25 lookups a day and they are used up. Prices update again tomorrow.';break}
+    const h=S.holdings.find(x=>x.ticker===k),sym=h?.cur==='CAD'?k+'.TRT':k;
+    let tries=0;
+    while(tries<2){
+      tries++;
+      try{
+        const j=await getJSON(`https://www.alphavantage.co/query?function=GLOBAL_QUOTE&symbol=${encodeURIComponent(sym)}&apikey=${encodeURIComponent(avKey())}`);
+        avBump();
+        const q=j['Global Quote'],p=num(q?.['05. price']);
+        if(p){S.quotes[k]={price:p,prevClose:num(q['08. previous close']),changePct:num(String(q['10. change percent']||'').replace('%','')),name:S.quotes[k]?.name||'',asOf:String(q['07. latest trading day']||''),at:Date.now()};saveMeta('quotes');render();break}
+        const info=String(j.Information||j.Note||j['Error Message']||'');
+        if(/per second/i.test(info)){await sleep(2500);continue}
+        if(/per day|daily/i.test(info)){err='The free price key allows 25 lookups a day and they are used up. Prices update again tomorrow.';tries=9;break}
+        if(/invalid api|apikey/i.test(info)){err='The stock-price key was not accepted. Check it in Settings.';tries=9;break}
+        err=`No price found for ${k}. Check the ticker and currency.`;break;
+      }catch(e){err='Could not reach the price service. Check your connection and press Refresh.';break}
+    }
+    if(tries===9)break;
+    await sleep(1300);
+  }
+  const P=pf('CAD');if(P.priced)save('snaps',{id:today(),date:today(),valueCAD:+P.value.toFixed(2),costCAD:+P.cost.toFixed(2),fx:usdcad()});
+  busy.prices=0;st('prices',err?{err}:{});
+}
+
+/* News: BBC and CBC feeds through rss2json, one at a time; GDELT as a fallback per category */
+const FEEDS=[['World','https://feeds.bbci.co.uk/news/world/rss.xml','BBC News',8,'(world OR international) sourcelang:english'],['Canada','https://www.cbc.ca/webfeed/rss/rss-topstories','CBC News',5,'canada sourcecountry:canada sourcelang:english'],['Markets','https://www.cbc.ca/webfeed/rss/rss-business','CBC News',5,'(stocks OR markets OR economy) sourcelang:english'],['Tech','https://feeds.bbci.co.uk/news/technology/rss.xml','BBC News',5,'(technology OR "artificial intelligence") sourcelang:english'],['Sport','https://feeds.bbci.co.uk/sport/rss.xml','BBC Sport',5,'(football OR hockey OR basketball OR tennis) sourcelang:english'],['Science','https://feeds.bbci.co.uk/news/science_and_environment/rss.xml','BBC News',4,'(science OR space OR climate) sourcelang:english']];
+async function feed(c,u,src,n){const j=await getJSON('https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent(u));if(j.status!=='ok'||!j.items?.length)throw{code:'feed'};return j.items.slice(0,n).map(i=>({title:strip(i.title),summary:strip(i.description).slice(0,260),source:src,url:i.link,category:c}))}
+async function gdelt(c,q,n){const j=await getJSON(`https://api.gdeltproject.org/api/v2/doc/doc?query=${encodeURIComponent(q)}&mode=artlist&format=json&maxrecords=${n}&timespan=1d&sort=hybridrel`);return(j.articles||[]).map(a=>({title:strip(a.title),summary:'',source:a.domain||'',url:a.url,category:c}))}
+async function refreshNews(){
+  if(busy.news)return;busy.news=1;st('news',{busy:true});
+  let out=[];
+  try{out=await siteNews()}catch(e){}
+  if(!out.length)for(const [c,u,src,n,q] of FEEDS){
+    let got=[];
+    try{got=await feed(c,u,src,n)}catch(e){try{await sleep(800);got=await gdelt(c,q,n)}catch(e2){}}
+    out.push(...got);
+    await sleep(1200);
+  }
+  if(out.length){S.news={lead:out[0],items:out.slice(1),at:Date.now()};saveMeta('news');st('news',{})}
+  else st('news',{err:'Could not load the news right now. Press Refresh to try again.'});
+  busy.news=0;render();
+}
+
+/* Weather: Open-Meteo (no key) */
+function wmo(c,day){if(c===0||c===1)return day?['sun',c?'Mostly sunny':'Clear sky']:['night',c?'Mostly clear':'Clear night'];if(c===2)return['partly','Partly cloudy'];if(c===3)return['cloud','Overcast'];if(c===45||c===48)return['fog','Fog'];if((c>=51&&c<=67)||(c>=80&&c<=82))return['rain',c<60?'Drizzle':c>=80?'Rain showers':'Rain'];if((c>=71&&c<=77)||c===85||c===86)return['snow','Snow'];if(c>=95)return['storm','Thunderstorms'];return['cloud','Cloudy']}
+async function refreshWeather(){
+  const c=S.settings.city;if(!c||busy.wx)return;busy.wx=1;st('wx',{busy:true});
+  try{
+    let loc=S.settings.loc;
+    if(!loc||loc.q!==c){const parts=c.split(',').map(x=>x.trim()).filter(Boolean);const g=await getJSON(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(parts[0])}&count=10&language=en`);
+      const rs=g.results||[];const hint=(parts[1]||'').toLowerCase();const r=rs.find(x=>hint&&[x.admin1,x.country,x.country_code].some(v=>String(v||'').toLowerCase().startsWith(hint)))||rs[0];
+      if(!r)throw{code:'nocity'};loc={q:c,lat:r.latitude,lon:r.longitude,name:[r.name,r.admin1,r.country].filter(Boolean).join(', ')};S.settings.loc=loc;saveMeta('settings')}
+    const w=await getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${loc.lat}&longitude=${loc.lon}&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,is_day&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto&forecast_days=1`);
+    const [kind,cond]=wmo(w.current.weather_code,w.current.is_day);
+    S.weather={place:loc.name,tempC:w.current.temperature_2m,feelsC:w.current.apparent_temperature,cond,kind,high:w.daily.temperature_2m_max[0],low:w.daily.temperature_2m_min[0],windKmh:w.current.wind_speed_10m,rainChance:w.daily.precipitation_probability_max?.[0],note:`Feels like ${Math.round(w.current.apparent_temperature)}°C`,at:Date.now(),city:c};
+    saveMeta('weather');st('wx',{});
+  }catch(e){st('wx',{err:e?.code==='nocity'?'City not found. Try "City, Province" or "City, Country".':'Could not load the weather. Press Refresh to try again.'})}
+  busy.wx=0;render();
+}
+
+/* Daily market log: business headlines of the day plus how your holdings moved */
+async function refreshBrief(force){
+  const d=today(),ex=S.finlog.find(e=>e.date===d);
+  if((ex&&!force)||busy.brief)return;busy.brief=1;st('brief',{busy:true});
+  try{
+    let items=[];
+    try{items=(await siteNews()).filter(i=>i.category==='Markets')}catch(e){}
+    if(!items.length){try{items=await feed('Markets','https://www.cbc.ca/webfeed/rss/rss-business','CBC News',8)}catch(e){}
+      await sleep(1200);
+      try{items.push(...await feed('Markets','https://feeds.bbci.co.uk/news/business/rss.xml','BBC News',6))}catch(e){}}
+    if(!items.length)items=await gdelt('Markets','(stocks OR markets OR "interest rates" OR economy) sourcelang:english',10);
+    if(!items.length)throw{code:'bad'};
+    const P=pf(),seen=new Set();
+    const moves=[{name:'Your portfolio',changePct:P.priced?P.dayPct:null,value:P.priced?null:'waiting'},...[...new Set(S.holdings.map(h=>h.ticker))].map(k=>({name:k,changePct:S.quotes[k]?.changePct??null,value:S.quotes[k]?null:'—'})),{name:'US$1 in C$',value:usdcad().toFixed(4)}];
+    const uniq=items.filter(i=>!seen.has(i.title)&&seen.add(i.title));
+    save('finlog',{id:ex?.id||d,date:d,headline:uniq[0].title,summary:uniq[0].summary||'',moves,points:uniq.slice(1,7).map(i=>i.title),watch:[],sources:uniq.slice(0,7).filter(i=>safeUrl(i.url)).map(i=>({title:`${i.source}: ${i.title}`.slice(0,90),url:i.url})),note:ex?.note||'',at:Date.now()});
+    st('brief',{});
+  }catch(e){st('brief',{err:'Could not load market headlines. Press the button to try again.'})}
+  busy.brief=0;render();
+}
+const stale=(t,min)=>!t||Date.now()-t>min*6e4;
+async function autoRefresh(){
+  if(S.settings.city&&stale(S.weather?.at,30))await refreshWeather();
+  if(S.holdings.length)await refreshPrices();
+  if(stale(S.news?.at,90))await refreshNews();
+  if(!S.finlog.some(e=>e.date===today()))await refreshBrief();
+}
+
+/* ---------- setup link, backup and restore ---------- */
+const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const dec=s=>JSON.parse(decodeURIComponent(escape(atob(String(s).trim().replace(/-/g,'+').replace(/_/g,'/')))));
+function importData(o,replace){
+  if(!o||typeof o!=='object')throw new Error('bad');
+  for(const k of LISTS){const rows=o[k];if(!Array.isArray(rows))continue;
+    if(replace)S[k]=[];
+    for(const r of rows){if(!r||typeof r!=='object'||!r.id)continue;const i=S[k].findIndex(x=>x.id===r.id);if(i>=0)S[k][i]=r;else S[k].push(r)}
+    lsSet(k,S[k])}
+  if(o.settings&&typeof o.settings==='object'){Object.assign(S.settings,o.settings);saveMeta('settings')}
+}
+function backupCode(){const o={settings:S.settings};for(const k of LISTS)o[k]=S[k];return enc(o)}
+function checkSetupHash(){const m=location.hash.match(/^#setup=([\w-]+)/);if(!m)return;
+  try{importData(dec(m[1]),false);toast('Your dashboard is set up',null,1)}catch(e){toast('That setup link did not work')}
+  history.replaceState(null,'',location.pathname+location.search+'#overview')}
+
+/* ---------- derived data ---------- */
+const B=()=>S.settings.base||'CAD';
+const usdcad=()=>num(S.quotes._fx?.usdcad)||1.37;
+const conv=(n,from,to)=>n==null?null:from===to?n:from==='USD'?n*usdcad():n/usdcad();
+const snapVal=s=>conv(s.valueCAD??s.value,'CAD',B());
+function pf(base=B()){
+  let value=0,cost=0,dayChg=0,priced=S.holdings.length>0;
+  const rows=S.holdings.map(h=>{const cur=h.cur||'USD';const q=S.quotes[h.ticker];const p=q?.price??null;const c=h.shares*h.price;const v=p!=null?p*h.shares:null;
+    if(v==null)priced=false;value+=conv(v??c,cur,base);cost+=conv(c,cur,base);
+    let day=null;if(v!=null&&q.changePct!=null){day=v-v/(1+q.changePct/100);dayChg+=conv(day,cur,base)}
+    return{...h,cur,name:q?.name||'',p,c,v,vB:conv(v??c,cur,base),gain:v!=null?v-c:null,gp:v!=null&&c?(v-c)/c*100:null,dayPct:q?.changePct??null,day}});
+  const start=value-dayChg;
+  return{rows,value,cost,gain:value-cost,gp:cost?(value-cost)/cost*100:0,dayChg,dayPct:start?dayChg/start*100:0,priced};
+}
+function occurs(ev,ds){
+  if(ds<ev.date||(ev.until&&ds>ev.until)||(ev.skip||[]).includes(ds))return false;
+  if(ds===ev.date)return true;
+  const a=parseD(ev.date),b=parseD(ds);
+  switch(ev.rep){
+    case'daily':return true;
+    case'weekdays':{const w=b.getDay();return w>0&&w<6}
+    case'weekly':return a.getDay()===b.getDay();
+    case'biweekly':return a.getDay()===b.getDay()&&Math.round((b-a)/864e5)%14===0;
+    case'monthly':return a.getDate()===b.getDate();
+    case'yearly':return a.getDate()===b.getDate()&&a.getMonth()===b.getMonth();
+  }
+  return false;
+}
+const eventsOn=ds=>S.events.filter(e=>occurs(e,ds)).sort((a,b)=>(a.time||'').localeCompare(b.time||''));
+const e1rm=(w,r)=>r<=1?w:w*(1+r/30);
+const exKey=s=>String(s).trim().toLowerCase();
+function prs(){
+  const m={};
+  for(const l of S.lifts){const k=exKey(l.ex);const e=e1rm(l.w,l.reps);if(!m[k]||e>m[k].e)m[k]={...l,e}}
+  return Object.values(m).sort((a,b)=>b.date.localeCompare(a.date));
+}
+const runsSorted=()=>[...S.runs].sort((a,b)=>b.date.localeCompare(a.date));
+function weekStart(d){const x=new Date(d.getFullYear(),d.getMonth(),d.getDate());x.setDate(x.getDate()-((x.getDay()+6)%7));return x}
+function weekKm(off=0){const s=weekStart(new Date());s.setDate(s.getDate()-7*off);const e=new Date(s);e.setDate(e.getDate()+7);const a=ymd(s),b=ymd(e);return S.runs.filter(r=>r.date>=a&&r.date<b).reduce((t,r)=>t+r.km,0)}
+function trainMap(){const m={};for(const r of S.runs)(m[r.date]??={km:0,lifts:0}).km+=r.km;for(const l of S.lifts)(m[l.date]??={km:0,lifts:0}).lifts++;return m}
+function streak(){const m=trainMap();const d=new Date();if(!m[ymd(d)])d.setDate(d.getDate()-1);let n=0;while(m[ymd(d)]){n++;d.setDate(d.getDate()-1)}return n}
+const in27=s=>s>='2027-01-01'&&s<='2027-12-31';
+
+/* ---------- charts ---------- */
+const draws=new Map();
+const ro=new ResizeObserver(es=>es.forEach(e=>draws.get(e.target)?.()));
+function line(svg,pts,o={}){
+  const draw=()=>{
+    const W=svg.clientWidth||600,H=svg.clientHeight||200,mini=o.mini,p=mini?{l:2,r:2,t:6,b:6}:{l:60,r:14,t:14,b:28};
+    svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+    if(pts.length<2){svg.innerHTML=mini?'':`<text x="${W/2}" y="${H/2}" text-anchor="middle">${esc(o.empty||'Not enough data yet')}</text>`;return}
+    const ys=pts.map(q=>q.y);let lo=Math.min(...ys),hi=Math.max(...ys);const pd=(hi-lo)*.12||Math.abs(hi)*.02||1;lo-=pd;hi+=pd;
+    const X=i=>p.l+i*(W-p.l-p.r)/(pts.length-1);
+    const Y=v=>o.invert?p.t+(v-lo)/(hi-lo)*(H-p.t-p.b):p.t+(hi-v)/(hi-lo)*(H-p.t-p.b);
+    const d=pts.map((q,i)=>`${i?'L':'M'}${X(i).toFixed(1)},${Y(q.y).toFixed(1)}`).join('');
+    const gid=svg.id+'g',c=o.color||'#0a9be0';
+    let g='';
+    if(!mini)for(let i=0;i<=3;i++){const v=lo+(hi-lo)*i/3,y=Y(v);g+=`<line x1="${p.l}" x2="${W-p.r}" y1="${y}" y2="${y}" stroke="#0a6aa8" stroke-opacity=".12"/><text x="${p.l-8}" y="${y+4}" text-anchor="end">${esc(o.fmt?o.fmt(v):v.toFixed(0))}</text>`}
+    if(!mini){const idx=[0,Math.floor((pts.length-1)/2),pts.length-1].filter((v,i,a)=>a.indexOf(v)===i);g+=idx.map((i,j)=>`<text x="${X(i)}" y="${H-8}" text-anchor="${j===0?'start':j===idx.length-1?'end':'middle'}">${esc(pts[i].x)}</text>`).join('')}
+    svg.innerHTML=`<defs><linearGradient id="${gid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c}" stop-opacity=".35"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></linearGradient></defs>${g}<path d="${d}L${X(pts.length-1)},${H-p.b}L${X(0)},${H-p.b}Z" fill="url(#${gid})"/><path d="${d}" fill="none" stroke="${c}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>${mini?'':pts.map((q,i)=>`<circle cx="${X(i)}" cy="${Y(q.y)}" r="3.5" fill="#fff" stroke="${c}" stroke-width="2"><title>${esc(q.x)}: ${esc(o.fmt?o.fmt(q.y):q.y)}</title></circle>`).join('')}`;
+  };
+  if(!draws.has(svg))ro.observe(svg);
+  draws.set(svg,draw);draw();
+}
+
+/* ---------- weather icon ---------- */
+function wIcon(k){
+  const sun=`<circle cx="44" cy="40" r="20" fill="url(#ws)"/><circle cx="38" cy="33" r="7" fill="#fff" opacity=".6"/>`;
+  const cloud=(x=0,y=0,o=1)=>`<g transform="translate(${x},${y})" opacity="${o}"><path d="M22 72a14 14 0 0 1 2-28 20 20 0 0 1 38-4 15 15 0 0 1 14 32Z" fill="url(#wc)"/><path d="M28 50a16 14 0 0 1 28-6" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".9"/></g>`;
+  const drops=c=>[24,40,56].map(x=>`<path d="M${x} 80 l-4 10" stroke="${c}" stroke-width="5" stroke-linecap="round"/>`).join('');
+  const defs=`<defs><radialGradient id="ws" cx=".35" cy=".3"><stop offset="0" stop-color="#fff7b0"/><stop offset=".6" stop-color="#ffc21a"/><stop offset="1" stop-color="#f08a00"/></radialGradient><linearGradient id="wc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#bcdcf0"/></linearGradient></defs>`;
+  const b={sun,partly:sun+cloud(6,10),cloud:cloud(0,2)+cloud(-10,-8,.6),rain:cloud(0,-4)+drops('#2aa6e6'),snow:cloud(0,-4)+[24,40,56].map(x=>`<circle cx="${x}" cy="86" r="4" fill="#fff" stroke="#9cd" />`).join(''),storm:cloud(0,-4)+`<path d="M44 70 34 88h10l-6 12 16-20H44l6-10Z" fill="#ffc21a"/>`,fog:cloud(0,-8)+[74,84].map(y=>`<path d="M14 ${y}h60" stroke="#fff" stroke-width="5" stroke-linecap="round"/>`).join(''),night:`<path d="M54 22a22 22 0 1 0 14 34 18 18 0 0 1-14-34Z" fill="#fff3b0"/>`};
+  return `<svg viewBox="0 0 90 100" aria-hidden="true">${defs}${b[k]||b.partly}</svg>`;
+}
+
+/* ---------- render ---------- */
+let pfFilter=null,newsCat='All',bookFilter='all',cal={y:new Date().getFullYear(),m:new Date().getMonth(),sel:today()},newPR=null;
+function render(){
+  try{renderOverview()}catch(e){console.error(e)}
+  try{renderPortfolio()}catch(e){console.error(e)}
+  try{renderNews()}catch(e){console.error(e)}
+  try{renderLog()}catch(e){console.error(e)}
+  try{renderTraining()}catch(e){console.error(e)}
+  try{renderCal()}catch(e){console.error(e)}
+  try{renderBooks()}catch(e){console.error(e)}
+  try{renderSettings()}catch(e){console.error(e)}
+}
+function msgLine(k,el){const s=S.status[k]||{};const e=$(el);if(!e)return;e.hidden=!s.err;e.textContent=s.err||''}
+function btnBusy(id,k,txt,busyTxt){const b=$(id);if(!b)return;const on=!!S.status[k]?.busy;b.disabled=on;b.textContent=on?busyTxt:txt}
+
+function renderOverview(){
+  // ring
+  const n=new Date(),s=new Date(2027,0,1),e=new Date(2028,0,1);let p,big,sub;
+  if(n<s){const d=Math.ceil((s-n)/864e5);p=0;big=d===1?'1 day':`${d} days`;sub='until 2027 begins'}
+  else if(n>=e){p=1;big='Done';sub='2027 complete'}
+  else{const doy=Math.floor((new Date(n.getFullYear(),n.getMonth(),n.getDate())-s)/864e5)+1;p=(n-s)/(e-s);big=`Day ${doy}`;sub=`${(p*100).toFixed(1)}% of 2027`}
+  const C=2*Math.PI*58;
+  $('#ring').innerHTML=`<defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d4f7a8"/><stop offset=".5" stop-color="#5cc22e"/><stop offset="1" stop-color="#0a9be0"/></linearGradient><radialGradient id="rb" cx=".35" cy=".3"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d9f3ff" stop-opacity=".6"/></radialGradient></defs><circle cx="70" cy="70" r="58" fill="url(#rb)" stroke="rgba(255,255,255,.6)" stroke-width="12"/><circle cx="70" cy="70" r="58" fill="none" stroke="url(#rg)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${Math.max(p*C,.01)} ${C}" transform="rotate(-90 70 70)"/><text x="70" y="66" text-anchor="middle" font-family="Varela Round, Segoe UI, sans-serif" font-size="22" fill="#06324f">${esc(big)}</text><text x="70" y="88" text-anchor="middle" font-family="Varela Round, Segoe UI, sans-serif" font-size="13" fill="#3b6784">2027</text>`;
+  $('#ringTxt').textContent=sub;
+  // today list
+  const ds=today(),ev=eventsOn(ds),P=pf(),wk=weekKm(),L=[];
+  L.push(ev.length?`${ev.length} event${ev.length>1?'s':''} today: ${ev.slice(0,2).map(e=>(e.time?e.time+' ':'')+e.title).join(', ')}${ev.length>2?'…':''}`:'Nothing on the calendar today');
+  if(S.holdings.length)L.push(P.priced?`Portfolio ${P.dayChg>=0?'up':'down'} ${Math.abs(P.dayPct).toFixed(2)}% today, ${P.gain>=0?'up':'down'} ${Math.abs(P.gp).toFixed(1)}% overall`:'Portfolio prices are updating');
+  const tm=trainMap()[ds];
+  L.push(tm?`Trained today${tm.km?`: ${tm.km.toFixed(1)} km run`:''}${tm.lifts?`${tm.km?',':':'} ${tm.lifts} lift${tm.lifts>1?'s':''}`:''}`:wk?`${wk.toFixed(1)} km run this week`:'No training logged yet this week');
+  if(S.weather?.cond)L.push(`${Math.round(S.weather.tempC)}°C, ${String(S.weather.cond).toLowerCase()}${S.weather.rainChance!=null?`, ${Math.round(S.weather.rainChance)}% chance of rain`:''}`);
+  const rd=S.books.find(b=>b.status==='reading');if(rd)L.push(`Reading ${rd.title}`);
+  $('#todayList').innerHTML=L.map(x=>`<li>${esc(x)}</li>`).join('');
+  // weather
+  const w=S.weather,ws=S.status.wx||{};
+  const needCity=!S.settings.city;
+  $('#cityForm').hidden=!needCity&&!showCity;
+  $('#wxChange').hidden=needCity;$('#wxRefresh').hidden=needCity;
+  $('#wxRefresh').textContent=ws.busy?'Updating…':'Refresh';
+  $('#wxBody').innerHTML=needCity?`<p class="muted">Add your city to see local weather.</p>`:
+    (w&&w.city===S.settings.city?`<div class="wxmain">${wIcon(w.kind)}<div><div class="temp">${Math.round(num(w.tempC)??0)}°</div><div style="font-weight:800">${esc(w.cond)}</div></div></div><div class="muted">${esc(w.place)} · High ${Math.round(num(w.high)??0)}° · Low ${Math.round(num(w.low)??0)}°${num(w.windKmh)!=null?` · Wind ${Math.round(w.windKmh)} km/h`:''}</div>${w.note?`<div style="font-weight:700">${esc(w.note)}</div>`:''}<div class="muted">Updated ${ago(w.at)}</div>`:`<p class="muted">${ws.busy?'Fetching the weather…':'Weather will appear here.'}</p>`)+(ws.err?`<p class="err">${esc(ws.err)}</p>`:'');
+  // portfolio card
+  const cardHead=(t,v)=>`<div class="chead"><h2>${t}</h2><a class="lnk" href="#${v}">Open ›</a></div>`;
+  $('#ovPort').innerHTML=cardHead('Portfolio','portfolio')+(S.holdings.length?`<div class="ovl"><b>${money(P.value)}</b><span class="${P.priced?sgn(P.dayChg):'muted'}" style="font-weight:800">${P.priced?pct(P.dayPct)+' today':'Waiting for prices'}</span></div><div class="muted">Total gain <span class="${sgn(P.gain)}" style="font-weight:800">${signMoney(P.gain)} (${pct(P.gp)})</span></div><svg id="ovSpark" class="spark" aria-hidden="true"></svg>${S.goals.slice(0,2).map(g=>{const n=goalNow(g),T=gTarget(g),p=n!=null&&T?Math.max(0,Math.min(100,n/T*100)):0;return`<div><div class="ovl" style="font-size:14px;font-weight:800"><span>${esc(g.title||GK[g.kind])}</span><span class="muted">${p.toFixed(0)}%</span></div><div class="prog" style="height:8px"><i style="width:${p}%"></i></div></div>`}).join('')}${P.rows.filter(r=>r.dayPct!=null).sort((a,b)=>Math.abs(b.dayPct)-Math.abs(a.dayPct)).slice(0,3).map(r=>`<div class="ovl"><span class="tk">${esc(r.ticker)}</span><span class="${sgn(r.dayPct)}" style="font-weight:800">${pct(r.dayPct)}</span></div>`).join('')}`:`<p class="empty">Add the stocks and ETFs you bought, with the price you paid, and they'll be tracked from there.</p><a class="btn sm" href="#portfolio" style="align-self:start;display:inline-grid;place-items:center;text-decoration:none">Add a purchase</a>`);
+  if(S.holdings.length){const sn=[...S.snaps].sort((a,b)=>a.date.localeCompare(b.date));line($('#ovSpark'),sn.map(x=>({x:x.date,y:snapVal(x)})),{mini:1,color:P.gain>=0?'#17923a':'#d33039'})}
+  // news card
+  const nw=S.news;
+  $('#ovNews').innerHTML=cardHead('Top headline','news')+(nw?.lead?`<h3 style="font-size:22px">${esc(nw.lead.title)}</h3><p>${esc(nw.lead.summary)}</p><div class="muted">${esc(nw.lead.source||'')}</div>${(nw.items||[]).slice(0,3).map(i=>`<div style="font-weight:700;border-top:1px solid rgba(0,100,160,.12);padding-top:6px">${esc(i.title)}</div>`).join('')}`:`<p class="empty">${S.status.news?.busy?'Fetching today\'s headlines…':esc(S.status.news?.err||'Headlines will appear here.')}</p>`);
+  // calendar card: next 7 days
+  const ag=[];for(let i=0;i<7;i++){const d=new Date();d.setDate(d.getDate()+i);const k=ymd(d);for(const e of eventsOn(k))ag.push({...e,on:k})}
+  $('#ovCal').innerHTML=cardHead('Next 7 days','calendar')+(ag.length?`<div class="agenda">${ag.slice(0,6).map(e=>`<button type="button" class="ag" data-act="ev" data-id="${esc(e.id)}" data-day="${e.on}"><i style="background:${COL[e.color]||COL.aqua}"></i><span><b>${esc(e.title)}</b><small>${e.on===ds?'Today':fmtDay(e.on)}${e.time?' · '+esc(e.time)+(e.end?'–'+esc(e.end):''):''}${e.rep&&e.rep!=='none'?' · repeats':''}</small></span></button>`).join('')}</div>`:`<p class="empty">Nothing planned this week.</p>`)+`<button class="btn green sm" type="button" data-act="newev" style="align-self:start">New event</button>`;
+  // training card
+  const lr=runsSorted()[0],pr=prs()[0];
+  $('#ovTrain').innerHTML=cardHead('Training','training')+`<div class="ovl"><b>${wk.toFixed(1)} km</b><span class="muted">this week</span></div><div class="muted">Streak: <b style="color:var(--ink)">${streak()} day${streak()===1?'':'s'}</b></div>${lr?`<div>Last run: <b>${lr.km.toFixed(2)} km in ${fmtDur(lr.sec)}</b> <span class="muted">(${fmtPace(lr.sec/lr.km)}, ${fmtDay(lr.date)})</span></div>`:''}${pr?`<div>Latest PR: <b>${esc(pr.ex)} ${pr.w} lb × ${pr.reps}</b> <span class="muted">(${fmtDay(pr.date)})</span></div>`:''}${!lr&&!pr?'<p class="empty">Log your first run or lift to start the board.</p>':''}`;
+  // log card
+  const fl=[...S.finlog].sort((a,b)=>b.date.localeCompare(a.date))[0];
+  $('#ovLog').innerHTML=cardHead('Market brief','markets')+(fl?`<div class="muted">${fl.date===ds?'Today':fmtDayY(fl.date)}</div><h3 style="font-size:20px">${esc(fl.headline)}</h3><div class="moves">${movesHtml(fl.moves.slice(0,4))}</div>`:`<p class="empty">${S.status.brief?.busy?'Writing today\'s brief…':'Today\'s market brief will appear here.'}</p>`);
+  // books card
+  const fin=S.books.filter(b=>b.status==='finished'&&in27(b.date||'')).length,g=+S.settings.bookGoal||24;
+  $('#ovBooks').innerHTML=cardHead('Books','books')+`<div class="ovl"><b>${fin} / ${g}</b><span class="muted">read in 2027</span></div><div class="prog"><i style="width:${Math.min(100,fin/g*100)}%"></i></div>${rd?`<div>Reading now: <b>${esc(rd.title)}</b>${rd.author?` <span class="muted">by ${esc(rd.author)}</span>`:''}</div>`:''}`;
+}
+function movesHtml(m){return(m||[]).map(x=>{const c=num(x.changePct);return`<span class="move">${esc(x.name)}<span class="${c!=null?sgn(c):''}">${c!=null?pct(c):esc(x.value??'')}</span></span>`}).join('')}
+
+function investedSplit(){const t={CAD:0,USD:0};for(const h of S.holdings)t[h.cur||'USD']+=h.shares*h.price;return[t.CAD?money(t.CAD,2,'CAD')+' (CAD)':'',t.USD?money(t.USD,2,'USD'):''].filter(Boolean).join(' + ')}
+function renderPortfolio(){
+  const P=pf(),qs=S.status.prices||{};
+  btnBusy('#pfRefresh','prices','Refresh prices','Updating prices…');msgLine('prices','#pfErr');
+  const at=Math.max(0,...S.holdings.map(h=>S.quotes[h.ticker]?.at||0));
+  $('#pfAsOf').textContent=S.holdings.length?(at?`Prices updated ${ago(at)}`:'Waiting for live prices'):'Add your first purchase below';
+  $('#pfTitle').textContent=S.holdings.length&&P.priced?`Portfolio ${P.gain>=0?'up':'down'} ${Math.abs(P.gp).toFixed(1)}% since you bought`:'Portfolio';
+  $('#pfStats').innerHTML=[['Value now',money(P.value),''],['Total invested',money(P.cost),'',investedSplit()],['Total gain',`${signMoney(P.gain)}`,sgn(P.gain),pct(P.gp)],['Today',signMoney(P.dayChg),sgn(P.dayChg),pct(P.dayPct)]].map(([l,v,c,s])=>`<div class="glass stat"><span>${l}</span><b class="${c}">${v}</b>${s?`<span class="${c}">${s}</span>`:''}</div>`).join('');
+  $('#pfBase').innerHTML=['CAD','USD'].map(c=>`<button type="button" class="chipbtn ${B()===c?'on':''}" data-act="base" data-c="${c}">Totals in ${c}</button>`).join('')+`<span class="muted">US$1 = C$${usdcad().toFixed(4)}${S.quotes._fx?'':' (estimate until prices load)'}</span>`;
+  renderGoals();
+  const sn=[...S.snaps].sort((a,b)=>a.date.localeCompare(b.date));
+  line($('#pfChart'),sn.map(x=>({x:fmtDay(x.date),y:snapVal(x)})),{fmt:v=>money(v,0),empty:'The chart fills in as prices refresh each day',color:'#0a9be0'});
+  // allocation
+  const g={};for(const r of P.rows)g[r.ticker]=(g[r.ticker]||0)+r.vB;
+  const arr=Object.entries(g).sort((a,b)=>b[1]-a[1]),tot=arr.reduce((t,x)=>t+x[1],0)||1,C=2*Math.PI*60;let off=0;
+  $('#pfAlloc').innerHTML=arr.length?`<svg viewBox="0 0 170 170" width="170" height="170" role="img" aria-label="Allocation by holding">${arr.map(([t,v],i)=>{const L=v/tot*C;const s=`<circle cx="85" cy="85" r="60" fill="none" stroke="${PAL[i%PAL.length]}" stroke-width="${pfFilter===t?30:24}" stroke-dasharray="${L} ${C-L}" stroke-dashoffset="${-off}" transform="rotate(-90 85 85)" style="cursor:pointer" data-act="pff" data-t="${esc(t)}"><title>${esc(t)} ${(v/tot*100).toFixed(1)}%</title></circle>`;off+=L;return s}).join('')}<circle cx="85" cy="85" r="46" fill="rgba(255,255,255,.7)"/><text x="85" y="82" text-anchor="middle" font-family="Varela Round, Segoe UI, sans-serif" font-size="15" fill="#06324f">${arr.length}</text><text x="85" y="100" text-anchor="middle" font-size="12" fill="#3b6784">holding${arr.length>1?'s':''}</text></svg><div class="legend">${arr.map(([t,v],i)=>`<button type="button" class="${pfFilter===t?'on':''}" data-act="pff" data-t="${esc(t)}"><i style="background:${PAL[i%PAL.length]}"></i>${esc(t)}<span>${(v/tot*100).toFixed(1)}%</span></button>`).join('')}</div>`:`<p class="empty">Your allocation appears once you add a purchase.</p>`;
+  $('#pfClear').hidden=!pfFilter;
+  const rows=P.rows.filter(r=>!pfFilter||r.ticker===pfFilter).sort((a,b)=>b.vB-a.vB);
+  $('#pfTable').innerHTML=S.holdings.length?`<thead><tr><th class="name">Holding</th><th class="n">Shares</th><th class="n">Paid per share</th><th class="n">Price now</th><th class="n">Value</th><th class="n">Gain</th><th class="n">Today</th><th></th></tr></thead><tbody>${rows.map(r=>`<tr class="${pfFilter===r.ticker?'hl':''}"><td class="name"><span class="tk">${esc(r.ticker)}<small>${esc(r.cur)}${r.name?' · '+esc(r.name):''}${r.date?' · '+fmtDayY(r.date):''}</small></span></td><td class="n">${+r.shares.toFixed(4)}</td><td class="n">${money(r.price,2,r.cur)}<br><small class="muted">${money(r.c,2,r.cur)} paid</small></td><td class="n">${r.p!=null?money(r.p,2,r.cur):'…'}</td><td class="n">${money(r.v??r.c,2,r.cur)}</td><td class="n ${sgn(r.gain)}">${r.gain!=null?`${signMoney(r.gain,r.cur)}<br><small>${pct(r.gp)}</small>`:'—'}</td><td class="n ${sgn(r.dayPct)}">${pct(r.dayPct)}</td><td class="rowacts"><button class="lnk" type="button" data-act="edith" data-id="${esc(r.id)}">Edit</button><button class="lnk" type="button" data-act="del" data-k="holdings" data-id="${esc(r.id)}" data-l="${esc(r.ticker)} purchase">Delete</button></td></tr>`).join('')}</tbody>`:`<tbody><tr><td class="muted">No holdings yet.</td></tr></tbody>`;
+}
+
+function renderNews(){
+  btnBusy('#newsRefresh','news','Refresh headlines','Fetching…');msgLine('news','#newsErr');
+  const nw=S.news;$('#newsAsOf').textContent=nw?`Updated ${ago(nw.at)} · refreshes every 90 minutes`:'';
+  const link=(i,t)=>{const u=safeUrl(i.url);return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`:t};
+  const all=nw?[...(nw.lead?[nw.lead]:[]),...(nw.items||[])]:[];
+  $('#marq').hidden=!all.length;
+  const tr=all.map(i=>`<span>${link(i,esc(i.title))}</span>`).join('');
+  $('#marq').innerHTML=all.length?`<div class="tr">${tr}${tr}</div>`:'';
+  $('#newsLead').innerHTML=nw?.lead?`<div class="meta"><span class="cat">${esc(nw.lead.category||'Top story')}</span>${esc(nw.lead.source||'')}</div><h2>${link(nw.lead,esc(nw.lead.title))}</h2><p>${esc(nw.lead.summary)}</p><div>${starBtn(nw.lead)}</div>`:`<p class="empty">${S.status.news?.busy?'Fetching today\'s headlines…':'Press Refresh headlines to load the news.'}</p>`;
+  const cats=['All','World','Canada','Markets','Tech','Sport','Science','Saved'];
+  $('#newsCats').innerHTML=cats.map(c=>`<button type="button" class="chipbtn ${newsCat===c?'on':''}" data-act="ncat" data-c="${c}">${c}${c==='Saved'&&S.saved.length?` (${S.saved.length})`:''}</button>`).join('');
+  const list=newsCat==='Saved'?[...S.saved].sort((a,b)=>b.savedAt-a.savedAt):(nw?.items||[]).filter(i=>newsCat==='All'||String(i.category).toLowerCase()===newsCat.toLowerCase());
+  $('#newsList').innerHTML=list.length?list.map(i=>`<article class="glass nitem"><div class="meta"><span class="cat">${esc(i.category||'News')}</span>${esc(i.source||'')}${starBtn(i)}</div><h3>${link(i,esc(i.title))}</h3><p class="muted" style="font-size:15px">${esc(i.summary)}</p></article>`).join(''):`<p class="empty">${newsCat==='Saved'?'Star a story to keep it here.':'No stories in this category right now.'}</p>`;
+}
+const nid=i=>'n'+[...String(i.url||i.title)].reduce((h,c)=>(h*31+c.charCodeAt(0))>>>0,7).toString(36);
+function starBtn(i){const on=S.saved.some(s=>s.id===nid(i));return`<button type="button" class="star ${on?'on':''}" data-act="star" data-n="${esc(nid(i))}" aria-pressed="${on}" aria-label="${on?'Remove from saved':'Save story'}">${on?'★':'☆'}</button>`}
+
+function renderLog(){
+  btnBusy('#briefRefresh','brief',S.finlog.some(e=>e.date===today())?'Update today\'s log':'Save today\'s log','Loading headlines…');msgLine('brief','#briefErr');
+  const L=[...S.finlog].sort((a,b)=>b.date.localeCompare(a.date));
+  $('#logList').innerHTML=L.length?L.map((e,i)=>`<details class="glass entry" ${i===0?'open':''}><summary><span class="muted" style="font-weight:800">${e.date===today()?'Today':fmtDayY(e.date)}</span><h2 style="margin:0">${esc(e.headline)}</h2></summary>
+  <p style="font-size:17px">${esc(e.summary)}</p><div class="moves">${movesHtml(e.moves)}</div>
+  ${e.points?.length?`<ul>${e.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}
+  ${e.watch?.filter(w=>w.ticker&&w.note).length?`<div><b>Your holdings in the news</b><ul>${e.watch.filter(w=>w.ticker&&w.note).map(w=>`<li><b>${esc(w.ticker)}</b>: ${esc(w.note)}</li>`).join('')}</ul></div>`:''}
+  ${e.sources?.length?`<div class="meta">Sources: ${e.sources.filter(s=>safeUrl(s.url)).map(s=>`<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.title||new URL(s.url).hostname)}</a>`).join(' · ')}</div>`:''}
+  <label>My notes<textarea id="note-${esc(e.id)}" class="live">${esc(e.note||'')}</textarea></label>
+  <div class="chips"><button class="btn sm ghost" type="button" data-act="note" data-id="${esc(e.id)}">Save note</button><button class="lnk" type="button" data-act="del" data-k="finlog" data-id="${esc(e.id)}" data-l="Brief">Delete entry</button></div></details>`).join(''):`<p class="empty glass" style="padding:20px">${S.status.brief?.busy?'Writing today\'s brief…':'No briefs yet. The first one is written automatically, or press the button above.'}</p>`;
+}
+
+function renderTraining(){
+  const runs=runsSorted(),r27=S.runs.filter(r=>in27(r.date)),km27=r27.reduce((t,r)=>t+r.km,0),goal=+S.settings.kmGoal||500;
+  const days27=Object.keys(trainMap()).filter(in27).length;
+  $('#trTitle').textContent=r27.length?`${km27.toFixed(1)} km run in 2027`:'Training';
+  $('#trSub').textContent=`${streak()}-day streak · ${weekKm().toFixed(1)} km this week`;
+  $('#trStats').innerHTML=[['Runs in 2027',r27.length],['Lifting sessions in 2027',new Set(S.lifts.filter(l=>in27(l.date)).map(l=>l.date)).size],['Training days in 2027',days27],['Current streak',`${streak()} days`]].map(([l,v])=>`<div class="glass stat"><span>${l}</span><b>${v}</b></div>`).join('');
+  if(document.activeElement!==$('#kmGoal'))$('#kmGoal').value=goal;
+  $('#kmBar').style.width=Math.min(100,km27/goal*100)+'%';
+  const doy=Math.max(0,Math.min(365,Math.floor((new Date()-new Date(2027,0,1))/864e5)+1));const pace=goal*doy/365;
+  $('#kmTxt').textContent=`${km27.toFixed(1)} of ${goal} km (${(km27/goal*100).toFixed(1)}%)`+(doy>0?` · ${km27>=pace?'ahead of':'behind'} pace by ${Math.abs(km27-pace).toFixed(1)} km`:' · starts 1 January');
+  // datalist
+  const exs=[...new Set(['Bench press','Squat','Deadlift','Overhead press','Barbell row','Pull-up','Incline bench','Romanian deadlift','Leg press','Hip thrust',...S.lifts.map(l=>l.ex)])];
+  $('#exList').innerHTML=exs.map(x=>`<option value="${esc(x)}">`).join('');
+  // PR board
+  const P=prs();const wk=ymd(new Date(Date.now()-7*864e5));
+  $('#prBoard').innerHTML=P.length?P.map(p=>`<div class="pr ${p.date>=wk?'new':''}">${p.date>=wk?'<span class="badge">New PR</span>':''}<span class="muted" style="font-weight:800">${esc(p.ex)}</span><b>${p.w} lb × ${p.reps}</b><span class="muted">Est. 1RM ${Math.round(p.e)} lb · ${fmtDayY(p.date)}</span></div>`).join(''):`<p class="empty">Log a lift and your best for each exercise appears here.</p>`;
+  // run records
+  const D=[[1,'1 km'],[5,'5K'],[10,'10K'],[21.0975,'Half marathon'],[42.195,'Marathon']];
+  const rec=D.map(([d,l])=>{let b=null;for(const r of S.runs)if(r.km>=d*.98&&r.km<=d*1.06){const est=r.sec/r.km*d;if(!b||est<b.est)b={...r,est}}return b&&{l,b}}).filter(Boolean);
+  const longest=[...S.runs].sort((a,b)=>b.km-a.km)[0],fastest=S.runs.filter(r=>r.km>=3).sort((a,b)=>a.sec/a.km-b.sec/b.km)[0];
+  $('#runRecs').innerHTML=S.runs.length?[...rec.map(({l,b})=>`<div class="pr"><span class="muted" style="font-weight:800">${l}</span><b>${fmtDur(b.est)}</b><span class="muted">${fmtPace(b.sec/b.km)} · ${fmtDayY(b.date)}</span></div>`),longest?`<div class="pr"><span class="muted" style="font-weight:800">Longest run</span><b>${longest.km.toFixed(2)} km</b><span class="muted">${fmtDur(longest.sec)} · ${fmtDayY(longest.date)}</span></div>`:'',fastest?`<div class="pr"><span class="muted" style="font-weight:800">Fastest pace (3 km+)</span><b>${fmtPace(fastest.sec/fastest.km)}</b><span class="muted">${fastest.km.toFixed(2)} km · ${fmtDayY(fastest.date)}</span></div>`:''].join(''):`<p class="empty">Log a run to start your records. Runs within a few percent of 1 km, 5K, 10K, half and full marathon count for those records.</p>`;
+  // weekly bars
+  const wks=[];for(let i=11;i>=0;i--){const s=weekStart(new Date());s.setDate(s.getDate()-7*i);wks.push({l:s.toLocaleDateString([], {day:'numeric',month:'short'}),v:weekKm(i)})}
+  const mx=Math.max(1,...wks.map(w=>w.v));
+  $('#weekBars').innerHTML=wks.map(w=>`<div title="Week of ${w.l}: ${w.v.toFixed(1)} km"><b>${w.v?w.v.toFixed(0):''}</b><i style="height:${w.v/mx*100}%"></i><span>${w.l.split(' ')[0]}</span></div>`).join('');
+  // pace
+  const pr=[...S.runs].sort((a,b)=>a.date.localeCompare(b.date)).slice(-30);
+  line($('#paceChart'),pr.map(r=>({x:fmtDay(r.date),y:r.sec/r.km})),{fmt:v=>fmtPace(v).replace(' /km',''),invert:1,color:'#3aa81f',empty:'Log two runs to see your pace trend'});
+  // heatmap
+  const tm=trainMap();let h='';const s=new Date(2027,0,1);for(let i=0;i<(s.getDay()+6)%7;i++)h+='<i class="x"></i>';
+  for(const d=new Date(s);d.getFullYear()===2027;d.setDate(d.getDate()+1)){const k=ymd(d),t=tm[k];const lv=!t?'':t.km>=10||(t.km&&t.lifts)?'l3':t.km?'l2':'l1';h+=`<i class="${lv}${k===today()?' t':''}" title="${fmtDay(k)}${t?`: ${t.km?t.km.toFixed(1)+' km':''}${t.km&&t.lifts?', ':''}${t.lifts?t.lifts+' lift'+(t.lifts>1?'s':''):''}`:''}"></i>`}
+  $('#heat').innerHTML=h;
+  // tables
+  $('#runTable').innerHTML=runs.length?`<thead><tr><th class="name">Date</th><th class="n">Distance</th><th class="n">Time</th><th class="n">Pace</th><th></th></tr></thead><tbody>${runs.slice(0,12).map(r=>`<tr><td class="name">${fmtDay(r.date)}<br><small class="muted">${esc(r.type||'')}${r.notes?' · '+esc(r.notes):''}</small></td><td class="n">${r.km.toFixed(2)} km</td><td class="n">${fmtDur(r.sec)}</td><td class="n">${fmtPace(r.sec/r.km)}</td><td class="rowacts"><button class="lnk" type="button" data-act="editr" data-id="${esc(r.id)}">Edit</button><button class="lnk" type="button" data-act="del" data-k="runs" data-id="${esc(r.id)}" data-l="Run">Delete</button></td></tr>`).join('')}</tbody>`:'<tbody><tr><td class="muted">No runs yet.</td></tr></tbody>';
+  const lifts=[...S.lifts].sort((a,b)=>b.date.localeCompare(a.date));
+  $('#liftTable').innerHTML=lifts.length?`<thead><tr><th class="name">Date</th><th>Exercise</th><th class="n">Weight</th><th class="n">Sets × reps</th><th></th></tr></thead><tbody>${lifts.slice(0,12).map(l=>`<tr><td class="name">${fmtDay(l.date)}</td><td>${esc(l.ex)}</td><td class="n">${l.w} lb</td><td class="n">${l.sets||1} × ${l.reps}</td><td class="rowacts"><button class="lnk" type="button" data-act="editl" data-id="${esc(l.id)}">Edit</button><button class="lnk" type="button" data-act="del" data-k="lifts" data-id="${esc(l.id)}" data-l="Lift">Delete</button></td></tr>`).join('')}</tbody>`:'<tbody><tr><td class="muted">No lifts yet.</td></tr></tbody>';
+}
+
+function renderCal(){
+  const first=new Date(cal.y,cal.m,1),off=(first.getDay()+6)%7,dim=new Date(cal.y,cal.m+1,0).getDate(),cells=Math.ceil((off+dim)/7)*7;
+  $('#calTitle').textContent=first.toLocaleDateString([], {month:'long',year:'numeric'});
+  const tm=trainMap(),td=today();
+  let h=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(d=>`<div class="dow">${d}</div>`).join('');
+  for(let i=0;i<cells;i++){const d=new Date(cal.y,cal.m,1-off+i),k=ymd(d),ev=eventsOn(k),t=tm[k];
+    h+=`<button type="button" class="day${d.getMonth()!==cal.m?' out':''}${k===td?' today':''}${k===cal.sel?' sel':''}" data-act="day" data-d="${k}" aria-label="${d.toDateString()}${ev.length?`, ${ev.length} event${ev.length>1?'s':''}`:''}"><span class="dn">${d.getDate()}</span>${ev.slice(0,3).map(e=>`<span class="chip" style="background:${COL[e.color]||COL.aqua}">${e.time?esc(e.time)+' ':''}${esc(e.title)}</span>`).join('')}${ev.length>3?`<span class="more">+${ev.length-3} more</span>`:''}${t?`<span class="tdot">${t.km?t.km.toFixed(1)+' km':''}${t.km&&t.lifts?' · ':''}${t.lifts?'lifted':''}</span>`:''}</button>`}
+  $('#calGrid').innerHTML=h;
+  const ev=eventsOn(cal.sel),t=tm[cal.sel];
+  const runs=S.runs.filter(r=>r.date===cal.sel),lifts=S.lifts.filter(l=>l.date===cal.sel);
+  $('#dayPanel').innerHTML=`<h2>${parseD(cal.sel).toLocaleDateString([], {weekday:'long',day:'numeric',month:'long'})}</h2>
+  <div class="agenda">${ev.length?ev.map(e=>`<button type="button" class="ag" data-act="ev" data-id="${esc(e.id)}" data-day="${cal.sel}"><i style="background:${COL[e.color]||COL.aqua}"></i><span><b>${esc(e.title)}</b><small>${e.time?esc(e.time)+(e.end?'–'+esc(e.end):''):'All day'}${e.rep&&e.rep!=='none'?' · repeats '+esc(REP[e.rep]):''}${e.notes?' · '+esc(e.notes):''}</small></span></button>`).join(''):'<p class="empty">No events.</p>'}</div>
+  ${t?`<h3>Training</h3>${runs.map(r=>`<div>Run: <b>${r.km.toFixed(2)} km</b> in ${fmtDur(r.sec)} <span class="muted">(${fmtPace(r.sec/r.km)})</span></div>`).join('')}${lifts.map(l=>`<div>${esc(l.ex)}: <b>${l.w} lb</b> ${l.sets||1} × ${l.reps}</div>`).join('')}`:''}
+  <button class="btn green sm" type="button" data-act="newev" data-day="${cal.sel}" style="justify-self:start">Add event on this day</button>`;
+}
+const REP={daily:'daily',weekdays:'on weekdays',weekly:'weekly',biweekly:'every 2 weeks',monthly:'monthly',yearly:'yearly'};
+
+function renderBooks(){
+  const g=+S.settings.bookGoal||24,fin=S.books.filter(b=>b.status==='finished'),f27=fin.filter(b=>in27(b.date||''));
+  $('#bkTitle').textContent=f27.length?`${f27.length} book${f27.length>1?'s':''} read in 2027`:'Books';
+  const pages=f27.reduce((t,b)=>t+(+b.pages||0),0);
+  $('#bkSub').textContent=`${f27.length} of ${g} goal${pages?` · ${pages.toLocaleString()} pages`:''} · ${S.books.filter(b=>b.status==='reading').length} reading now`;
+  if(document.activeElement!==$('#bookGoal'))$('#bookGoal').value=g;
+  $('#bkBar').style.width=Math.min(100,f27.length/g*100)+'%';
+  const F=[['all','All'],['finished','Finished'],['reading','Reading now'],['want','Want to read']];
+  $('#bookFilters').innerHTML=F.map(([k,l])=>`<button type="button" class="chipbtn ${bookFilter===k?'on':''}" data-act="bf" data-f="${k}">${l} (${k==='all'?S.books.length:S.books.filter(b=>b.status===k).length})</button>`).join('');
+  const ord={reading:0,finished:1,want:2};
+  const L=S.books.filter(b=>bookFilter==='all'||b.status===bookFilter).sort((a,b)=>(ord[a.status]-ord[b.status])||String(b.date||'').localeCompare(String(a.date||'')));
+  $('#bookList').innerHTML=L.length?L.map(b=>{const h=[...b.title].reduce((t,c)=>(t*31+c.charCodeAt(0))>>>0,3)%360;const ini=b.title.split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase();
+    return`<article class="glass book"><div class="cover" style="background:linear-gradient(160deg,hsl(${h} 75% 62%),hsl(${h} 70% 38%))">${esc(ini)}</div><div style="display:grid;gap:3px"><h3>${esc(b.title)}</h3>${b.author?`<span class="muted">${esc(b.author)}</span>`:''}<span class="muted" style="font-weight:800">${b.status==='finished'?(b.date?'Finished '+fmtDayY(b.date):'Finished'):b.status==='reading'?'Reading now':'Want to read'}${b.pages?` · ${b.pages} pages`:''}</span>${+b.rating?`<span class="stars" aria-label="${b.rating} stars">${'★'.repeat(+b.rating)}</span>`:''}${b.notes?`<span style="font-size:14px">${esc(b.notes)}</span>`:''}<span>${b.status!=='finished'?`<button class="lnk" type="button" data-act="bdone" data-id="${esc(b.id)}">Mark finished</button>`:''}<button class="lnk" type="button" data-act="editb" data-id="${esc(b.id)}">Edit</button><button class="lnk" type="button" data-act="del" data-k="books" data-id="${esc(b.id)}" data-l="Book">Delete</button></span></div></article>`}).join(''):`<p class="empty">${S.books.length?'No books here.':'Add the books you read this year.'}</p>`;
+}
+
+/* ---------- goals ---------- */
+const GK={value:'Portfolio worth',contrib:'New money invested',return:'Return in 2027',custom:'Goal'};
+function contrib27(){return S.holdings.filter(h=>in27(h.date||'')).reduce((t,h)=>t+conv(h.shares*h.price,h.cur||'USD',B()),0)}
+function goalNow(g){const P=pf();
+  if(g.kind==='value')return P.value;
+  if(g.kind==='contrib')return contrib27();
+  if(g.kind==='return'){const s=[...S.snaps].filter(x=>in27(x.date)).sort((a,b)=>a.date.localeCompare(b.date))[0];if(!s)return null;const sv=snapVal(s);return sv?(P.value-contrib27()-sv)/sv*100:null}
+  return num(g.prog)??0}
+const gTarget=g=>g.kind==='value'||g.kind==='contrib'?conv(+g.target,g.cur||'CAD',B()):+g.target;
+const gFmt=(g,v)=>v==null?'—':g.kind==='return'?pct(v):g.kind==='custom'?(+v).toLocaleString():money(v,0);
+function renderGoals(){
+  const yr=Math.max(0,Math.min(1,(new Date()-new Date(2027,0,1))/(new Date(2028,0,1)-new Date(2027,0,1))));
+  $('#goalList').innerHTML=S.goals.length?S.goals.map(g=>{const now=goalNow(g),T=gTarget(g),p=now!=null&&T?Math.max(0,Math.min(100,now/T*100)):0;
+    const pace=g.kind==='contrib'||g.kind==='custom'?(yr===0?'Starts 1 January':now>=T*yr?'On pace':'Behind pace'):g.kind==='return'&&now==null?'Starts with the first 2027 price update':'';
+    return`<div class="pr${p>=100?' new':''}">${p>=100?'<span class="badge">Reached</span>':''}<span class="muted" style="font-weight:800">${esc(g.title||GK[g.kind])}</span><b>${gFmt(g,now)}</b><span class="muted">of ${gFmt(g,T)} · ${p.toFixed(0)}%${pace?' · '+pace:''}</span><div class="prog" style="height:10px;margin:6px 0"><i style="width:${p}%"></i></div><span><button class="lnk" type="button" data-act="editg" data-id="${esc(g.id)}">${g.kind==='custom'?'Update':'Edit'}</button><button class="lnk" type="button" data-act="del" data-k="goals" data-id="${esc(g.id)}" data-l="Goal">Delete</button></span></div>`}).join(''):'<p class="empty">Add a goal for the year below, for example a portfolio value or how much new money to invest.</p>';
+}
+function gReset(){$('#gForm').reset();$('#gId').value='';$('#gSubmit').textContent='Add goal';$('#gCancel').hidden=true;$('#gProgL').hidden=true}
+$('#gKind').addEventListener('change',e=>{$('#gProgL').hidden=e.target.value!=='custom'});
+$('#gForm').addEventListener('submit',e=>{e.preventDefault();const id=$('#gId').value,old=S.goals.find(x=>x.id===id),kind=$('#gKind').value;
+  save('goals',{id:id||uid(),kind,title:$('#gTitle').value.trim(),target:+$('#gTarget').value,cur:kind==='value'||kind==='contrib'?B():'',prog:kind==='custom'?(+$('#gProg').value||0):0,at:old?.at||Date.now()});
+  toast(old?'Goal updated':'Goal added');gReset()});
+$('#gCancel').onclick=gReset;
+
+/* ---------- toast ---------- */
+function toast(msg,undo,win){const t=document.createElement('div');t.className='toast'+(win?' win':'');t.innerHTML=`<span></span>${undo?'<button type="button">Undo</button>':''}`;t.firstChild.textContent=msg;if(undo)t.querySelector('button').onclick=()=>{undo();t.remove()};$('#toast').append(t);setTimeout(()=>t.remove(),undo?7000:4500)}
+
+/* ---------- forms ---------- */
+$('#hForm').addEventListener('submit',e=>{e.preventDefault();
+  const t=$('#hTicker').value.trim().toUpperCase().replace(/[^A-Z0-9.\-]/g,'');if(!t)return;
+  const sh=+$('#hShares').value,amt=+$('#hPrice').value;if(!(sh>0))return;
+  const it={id:$('#hId').value||uid(),ticker:t,shares:sh,price:$('#hMode').value==='total'?amt/sh:amt,cur:$('#hCur').value,date:$('#hDate').value||''};
+  const isNew=!S.quotes[t];save('holdings',it);e.target.reset();$('#hId').value='';$('#hTitle').textContent='Add a purchase';$('#hSubmit').textContent='Add purchase';$('#hCancel').hidden=true;
+  toast(`${t} saved`);if(isNew)refreshPrices();});
+$('#hCancel').onclick=()=>{$('#hForm').reset();$('#hId').value='';$('#hTitle').textContent='Add a purchase';$('#hSubmit').textContent='Add purchase';$('#hCancel').hidden=true};
+$('#runForm').addEventListener('submit',e=>{e.preventDefault();
+  const sec=parseTime($('#rTime').value);if(!sec){$('#rTime').setCustomValidity('Use mm:ss or h:mm:ss, e.g. 24:30');$('#rTime').reportValidity();return}
+  const km=+$('#rDist').value,id=$('#rId').value;
+  const prevBest=S.runs.filter(r=>r.id!==id&&r.km>=3).reduce((m,r)=>Math.min(m,r.sec/r.km),Infinity);
+  save('runs',{id:id||uid(),date:$('#rDate').value,km,sec,type:$('#rType').value,notes:$('#rNotes').value.trim()});
+  if(km>=3&&sec/km<prevBest&&prevBest<Infinity)toast(`Fastest pace yet: ${fmtPace(sec/km)}`,null,1);else toast('Run saved');
+  e.target.reset();$('#rId').value='';$('#rDate').value=today();$('#runTitle').textContent='Log a run';$('#rSubmit').textContent='Save run';$('#rCancel').hidden=true});
+$('#rTime').addEventListener('input',e=>e.target.setCustomValidity(''));
+$('#rCancel').onclick=()=>{$('#runForm').reset();$('#rId').value='';$('#rDate').value=today();$('#runTitle').textContent='Log a run';$('#rSubmit').textContent='Save run';$('#rCancel').hidden=true};
+$('#liftForm').addEventListener('submit',e=>{e.preventDefault();
+  const ex=$('#lEx').value.trim(),w=+$('#lW').value,reps=+$('#lReps').value,id=$('#lId').value;
+  const prev=S.lifts.filter(l=>l.id!==id&&exKey(l.ex)===exKey(ex)).reduce((m,l)=>Math.max(m,e1rm(l.w,l.reps)),0);
+  save('lifts',{id:id||uid(),date:$('#lDate').value,ex,w,reps,sets:+$('#lSets').value||1});
+  if(e1rm(w,reps)>prev+.01)toast(prev?`New PR on ${ex}! ${w} lb × ${reps}`:`${ex} added to your PR board`,null,1);else toast('Lift saved');
+  const d=$('#lDate').value;e.target.reset();$('#lId').value='';$('#lDate').value=d;$('#lSets').value=1;$('#liftTitle').textContent='Log a lift';$('#lSubmit').textContent='Save lift';$('#lCancel').hidden=true});
+$('#lCancel').onclick=()=>{$('#liftForm').reset();$('#lId').value='';$('#lDate').value=today();$('#lSets').value=1;$('#liftTitle').textContent='Log a lift';$('#lSubmit').textContent='Save lift';$('#lCancel').hidden=true};
+$('#bookForm').addEventListener('submit',e=>{e.preventDefault();
+  const st=$('#bStatus').value;
+  save('books',{id:$('#bId').value||uid(),title:$('#bName').value.trim(),author:$('#bAuthor').value.trim(),status:st,date:$('#bDate').value||(st==='finished'?today():''),rating:+$('#bRating').value,pages:+$('#bPages').value||0,notes:$('#bNotes').value.trim()});
+  toast('Book saved');e.target.reset();$('#bId').value='';$('#bTitle').textContent='Add a book';$('#bSubmit').textContent='Add book';$('#bCancel').hidden=true});
+$('#bCancel').onclick=()=>{$('#bookForm').reset();$('#bId').value='';$('#bTitle').textContent='Add a book';$('#bSubmit').textContent='Add book';$('#bCancel').hidden=true};
+$('#kmGoal').addEventListener('change',e=>{const v=+e.target.value;if(v>0){S.settings.kmGoal=v;saveMeta('settings');render()}});
+$('#bookGoal').addEventListener('change',e=>{const v=+e.target.value;if(v>0){S.settings.bookGoal=v;saveMeta('settings');render()}});
+let showCity=false;
+$('#cityForm').addEventListener('submit',e=>{e.preventDefault();const c=$('#cityIn').value.trim();if(!c)return;S.settings.city=c;showCity=false;saveMeta('settings');S.weather=null;saveMeta('weather');render();refreshWeather()});
+$('#wxChange').onclick=()=>{showCity=!showCity;$('#cityIn').value=S.settings.city;render();if(showCity)$('#cityIn').focus()};
+$('#wxRefresh').onclick=()=>refreshWeather();
+$('#pfRefresh').onclick=()=>refreshPrices(true);
+$('#newsRefresh').onclick=()=>refreshNews();
+$('#briefRefresh').onclick=()=>refreshBrief(true);
+$('#pfClear').onclick=()=>{pfFilter=null;render()};
+$('#calPrev').onclick=()=>{cal.m--;if(cal.m<0){cal.m=11;cal.y--}renderCal()};
+$('#calNext').onclick=()=>{cal.m++;if(cal.m>11){cal.m=0;cal.y++}renderCal()};
+$('#calToday').onclick=()=>{const d=new Date();cal={y:d.getFullYear(),m:d.getMonth(),sel:today()};renderCal()};
+$('#calAdd').onclick=()=>openEvent(null,cal.sel);
+
+/* event dialog */
+const dlg=$('#evDlg');
+$('#evColors').innerHTML=Object.entries(COL).map(([k,c],i)=>`<label title="${k}"><input type="radio" name="evColor" id="evC-${k}" value="${k}" ${i?'':'checked'}><span style="background:${c}"></span></label>`).join('');
+function openEvent(ev,day){
+  $('#evForm').reset();$('#evId').value=ev?.id||'';$('#evTitle').value=ev?.title||'';$('#evDate').value=ev?.date||day||today();$('#evTime').value=ev?.time||'';$('#evEnd').value=ev?.end||'';$('#evRep').value=ev?.rep||'none';$('#evUntil').value=ev?.until||'';$('#evNotes').value=ev?.notes||'';
+  const c=$('#evC-'+(ev?.color||'aqua'));if(c)c.checked=true;
+  $('#evUntil').disabled=$('#evRep').value==='none';
+  $('#evDlgTitle').textContent=ev?'Edit event':'New event';
+  const rec=ev&&ev.rep&&ev.rep!=='none';
+  $('#evDelOne').hidden=!rec;$('#evDel').hidden=!ev;$('#evDel').textContent=rec?'Delete whole series':'Delete';
+  dlg.dataset.day=day||'';
+  try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}
+  $('#evTitle').focus();
+}
+$('#evForm').addEventListener('submit',e=>{e.preventDefault();
+  const id=$('#evId').value||uid(),old=S.events.find(x=>x.id===id);
+  const it={id,title:$('#evTitle').value.trim(),date:$('#evDate').value,time:$('#evTime').value,end:$('#evEnd').value,rep:$('#evRep').value,until:$('#evRep').value!=='none'?$('#evUntil').value:'',color:(document.querySelector('input[name=evColor]:checked')||{}).value||'aqua',notes:$('#evNotes').value.trim(),skip:old?.skip||[]};
+  if(!it.title||!it.date)return;
+  save('events',it);dlg.close();cal.sel=it.date;const d=parseD(it.date);cal.y=d.getFullYear();cal.m=d.getMonth();renderCal();toast(old?'Event updated':it.rep!=='none'?`Repeating event added (${REP[it.rep]})`:'Event added')});
+$('#evCancel').onclick=()=>dlg.close();
+$('#evDel').onclick=()=>{const id=$('#evId').value;dlg.close();remove('events',id,'Event')};
+$('#evDelOne').onclick=()=>{const ev=S.events.find(x=>x.id===$('#evId').value),day=dlg.dataset.day;dlg.close();if(!ev||!day)return;
+  const prev={...ev,skip:[...(ev.skip||[])]};save('events',{...ev,skip:[...(ev.skip||[]),day]});toast(`Removed on ${fmtDay(day)}`,()=>save('events',prev))};
+$('#evRep').addEventListener('change',e=>{$('#evUntil').disabled=e.target.value==='none'});
+
+/* clicks */
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act,id=b.dataset.id;
+  if(a==='del')remove(b.dataset.k,id,b.dataset.l);
+  else if(a==='base'){S.settings.base=b.dataset.c;saveMeta('settings');render()}
+  else if(a==='editg'){const g=S.goals.find(x=>x.id===id);if(!g)return;$('#gId').value=g.id;$('#gKind').value=g.kind;$('#gTitle').value=g.title||'';$('#gTarget').value=g.target;$('#gProg').value=g.prog||0;$('#gProgL').hidden=g.kind!=='custom';$('#gSubmit').textContent='Save goal';$('#gCancel').hidden=false;$('#gForm').scrollIntoView({behavior:'smooth',block:'center'})}
+  else if(a==='pff'){pfFilter=pfFilter===b.dataset.t?null:b.dataset.t;renderPortfolio()}
+  else if(a==='ncat'){newsCat=b.dataset.c;renderNews()}
+  else if(a==='bf'){bookFilter=b.dataset.f;renderBooks()}
+  else if(a==='day'){cal.sel=b.dataset.d;renderCal()}
+  else if(a==='newev')openEvent(null,b.dataset.day||today());
+  else if(a==='ev'){const ev=S.events.find(x=>x.id===id);if(ev)openEvent(ev,b.dataset.day)}
+  else if(a==='star'){const n=b.dataset.n,ex=S.saved.find(s=>s.id===n);if(ex)remove('saved',n,'Saved story');else{const nw=S.news;const i=[...(nw?.lead?[nw.lead]:[]),...(nw?.items||[])].find(x=>nid(x)===n);if(i)save('saved',{id:n,title:String(i.title||''),summary:String(i.summary||''),source:String(i.source||''),url:safeUrl(i.url),category:String(i.category||''),savedAt:Date.now()})}}
+  else if(a==='note'){const e2=S.finlog.find(x=>x.id===id);if(e2){save('finlog',{...e2,note:$('#note-'+CSS.escape(id)).value});toast('Note saved')}}
+  else if(a==='bdone'){const bk=S.books.find(x=>x.id===id);if(bk){save('books',{...bk,status:'finished',date:bk.date||today()});toast(`Finished ${bk.title}`,null,1)}}
+  else if(a==='edith'){const h=S.holdings.find(x=>x.id===id);if(!h)return;$('#hId').value=h.id;$('#hTicker').value=h.ticker;$('#hShares').value=h.shares;$('#hCur').value=h.cur||'USD';$('#hMode').value='total';$('#hPrice').value=+(h.shares*h.price).toFixed(2);$('#hDate').value=h.date||'';$('#hTitle').textContent=`Edit ${h.ticker} purchase`;$('#hSubmit').textContent='Save changes';$('#hCancel').hidden=false;$('#hForm').scrollIntoView({behavior:'smooth',block:'center'})}
+  else if(a==='editr'){const r=S.runs.find(x=>x.id===id);if(!r)return;$('#rId').value=r.id;$('#rDate').value=r.date;$('#rDist').value=r.km;$('#rTime').value=fmtDur(r.sec);$('#rType').value=r.type||'Easy';$('#rNotes').value=r.notes||'';$('#runTitle').textContent='Edit run';$('#rSubmit').textContent='Save changes';$('#rCancel').hidden=false;$('#runForm').scrollIntoView({behavior:'smooth',block:'center'})}
+  else if(a==='editl'){const l=S.lifts.find(x=>x.id===id);if(!l)return;$('#lId').value=l.id;$('#lDate').value=l.date;$('#lEx').value=l.ex;$('#lW').value=l.w;$('#lReps').value=l.reps;$('#lSets').value=l.sets||1;$('#liftTitle').textContent='Edit lift';$('#lSubmit').textContent='Save changes';$('#lCancel').hidden=false;$('#liftForm').scrollIntoView({behavior:'smooth',block:'center'})}
+  else if(a==='editb'){const k=S.books.find(x=>x.id===id);if(!k)return;$('#bId').value=k.id;$('#bName').value=k.title;$('#bAuthor').value=k.author||'';$('#bStatus').value=k.status;$('#bDate').value=k.date||'';$('#bRating').value=k.rating||0;$('#bPages').value=k.pages||'';$('#bNotes').value=k.notes||'';$('#bTitle').textContent='Edit book';$('#bSubmit').textContent='Save changes';$('#bCancel').hidden=false;$('#bookForm').scrollIntoView({behavior:'smooth',block:'center'})}
+});
+document.addEventListener('dblclick',e=>{const b=e.target.closest('.day');if(b)openEvent(null,b.dataset.d)});
+
+/* settings */
+function renderSettings(){const k=avKey();if(document.activeElement!==$('#avKeyIn'))$('#avKeyIn').value=k;$('#avInfo').textContent=k?`Key saved. ${avCount().n} of 25 free price lookups used today. Each holding refreshes about every 4 hours.`:'No key yet: live stock prices are off.'}
+$('#keyForm').addEventListener('submit',e=>{e.preventDefault();S.settings.avKey=$('#avKeyIn').value.trim();saveMeta('settings');renderSettings();toast('Key saved');refreshPrices(true)});
+async function copyText(t,msg){try{await navigator.clipboard.writeText(t);toast(msg)}catch(e){$('#restoreIn').value=t;$('#restoreIn').select();toast('Copy the selected code from the box')}}
+$('#copyBackup').onclick=()=>copyText(backupCode(),'Backup code copied');
+$('#copyLink').onclick=()=>copyText(location.origin+location.pathname+'#setup='+backupCode(),'Setup link copied: open it on your other device');
+$('#restoreBtn').onclick=()=>{const v=$('#restoreIn').value.trim().replace(/^.*#setup=/,'');if(!v)return;try{importData(dec(v),false);$('#restoreIn').value='';render();toast('Restored',null,1);autoRefresh()}catch(e){toast('That code did not work. Copy the whole code and try again.')}};
+
+/* routing */
+const VIEWS=['overview','portfolio','news','markets','training','calendar','books'];
+function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'overview';
+  document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
+  document.querySelectorAll('#tabs a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  draws.forEach(f=>f());}
+addEventListener('hashchange',()=>{route();scrollTo(0,0)});
+
+/* clock + bubbles */
+let lastMin=-1;
+const clockFmt=new Intl.DateTimeFormat([], {hour:'numeric',minute:'2-digit'});
+function tick(){const n=new Date(),pts=clockFmt.formatToParts(n),per=pts.find(p=>p.type==='dayPeriod')?.value||'';
+  $('#clock').innerHTML=`${esc(pts.filter(p=>p.type!=='dayPeriod').map(p=>p.value).join('').trim())}<small>:${pad(n.getSeconds())}${per?' '+esc(per):''}</small>`;
+  if(n.getMinutes()!==lastMin){lastMin=n.getMinutes();$('#dateLine').textContent=n.toLocaleDateString([], {weekday:'long',day:'numeric',month:'long',year:'numeric'});try{renderOverview()}catch(e){}}}
+const sky=$('#sky');
+for(let i=0;i<16;i++){const b=document.createElement('i');b.className='bub';const s=24+Math.random()*90;b.style.cssText=`width:${s}px;height:${s}px;left:${Math.random()*100}%;--dx:${(Math.random()*120-60).toFixed(0)}px;animation-duration:${18+Math.random()*26}s;animation-delay:${-Math.random()*40}s`;sky.append(b)}
+
+$('#rDate').value=today();$('#lDate').value=today();
+checkSetupHash();route();render();tick();setInterval(tick,1000);
+setInterval(()=>{autoRefresh()},15*6e4);
+autoRefresh();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input:not(.live),textarea:not(.live),select:not(.live)').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
