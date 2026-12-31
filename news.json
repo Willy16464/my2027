@@ -1,6 +1,14 @@
 {
- "at": "2026-12-31T03:31:42.235Z",
+ "at": "2026-12-31T05:14:47.892Z",
  "items": [
+  {
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+   "source": "BBC News",
+   "category": "World",
+   "date": "Thu, 31 Dec 2026 04:30:42 GMT"
+  },
   {
    "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
    "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
@@ -10,12 +18,12 @@
    "date": "Wed, 30 Dec 2026 21:03:27 GMT"
   },
   {
-   "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-   "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-   "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
+   "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+   "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
    "source": "BBC News",
    "category": "World",
-   "date": "Wed, 30 Dec 2026 16:12:12 GMT"
+   "date": "Thu, 31 Dec 2026 01:52:39 GMT"
   },
   {
    "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
@@ -26,12 +34,12 @@
    "date": "Wed, 30 Dec 2026 18:49:24 GMT"
   },
   {
-   "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-   "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
    "source": "BBC News",
    "category": "World",
-   "date": "Thu, 31 Dec 2026 01:52:39 GMT"
+   "date": "Thu, 31 Dec 2026 04:03:45 GMT"
   },
   {
    "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
@@ -50,14 +58,6 @@
    "date": "Wed, 30 Dec 2026 18:02:06 GMT"
   },
   {
-   "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-   "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-   "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o",
-   "source": "BBC News",
-   "category": "World",
-   "date": "Wed, 30 Dec 2026 19:17:46 GMT"
-  },
-  {
    "title": "Bishop says more than 30 Christians beheaded in Mozambique",
    "summary": "The latest attacks have drawn condemnation from countries around the world.",
    "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
@@ -66,20 +66,20 @@
    "date": "Thu, 31 Dec 2026 01:16:09 GMT"
   },
   {
+   "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+   "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+   "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
+   "source": "BBC News",
+   "category": "World",
+   "date": "Wed, 30 Dec 2026 16:12:12 GMT"
+  },
+  {
    "title": "California's Rose Parade postponed for first time ever over relentless storm",
    "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
    "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
    "source": "BBC News",
    "category": "World",
    "date": "Thu, 31 Dec 2026 02:19:56 GMT"
-  },
-  {
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
-   "source": "BBC News",
-   "category": "World",
-   "date": "Wed, 30 Dec 2026 15:32:19 GMT"
   },
   {
    "title": "Nurses sound alarm over safety risks after nurse killed at Ottawa mental health centre",
@@ -202,6 +202,14 @@
    "date": "Thu, 31 Dec 2026 00:07:05 GMT"
   },
   {
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+   "source": "BBC News",
+   "category": "Markets",
+   "date": "Wed, 30 Dec 2026 15:32:19 GMT"
+  },
+  {
    "title": "Google says cutting-edge AI code stolen in Christmas hack",
    "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
@@ -210,28 +218,12 @@
    "date": "Wed, 30 Dec 2026 10:47:35 GMT"
   },
   {
-   "title": "The end of the world? Why some experts are worried - and others aren't",
-   "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-   "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo",
-   "source": "BBC News",
-   "category": "Markets",
-   "date": "Wed, 30 Dec 2026 01:03:49 GMT"
-  },
-  {
    "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
    "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
    "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno",
    "source": "BBC News",
    "category": "Tech",
    "date": "Tue, 29 Dec 2026 01:44:59 GMT"
-  },
-  {
-   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-   "source": "BBC News",
-   "category": "Tech",
-   "date": "Mon, 28 Dec 2026 03:37:58 GMT"
   },
   {
    "title": "Why Man Utd's January agenda hangs on Rashford's future",
