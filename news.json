@@ -1,6 +1,14 @@
 {
- "at": "2026-12-31T09:05:24.453Z",
+ "at": "2026-12-31T10:04:55.957Z",
  "items": [
+  {
+   "title": "Dozens feared dead after avalanche buries Kashmir village",
+   "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+   "source": "BBC News",
+   "category": "World",
+   "date": "Thu, 31 Dec 2026 09:34:08 GMT"
+  },
   {
    "title": "New year ceasefire between Russia and Ukraine appears to be holding",
    "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
@@ -8,14 +16,6 @@
    "source": "BBC News",
    "category": "World",
    "date": "Thu, 31 Dec 2026 06:49:42 GMT"
-  },
-  {
-   "title": "Dozens feared dead after avalanche buries Kashmir village",
-   "summary": "Rescue operations are still under way and the death toll has not yet been confirmed.",
-   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
-   "source": "BBC News",
-   "category": "World",
-   "date": "Thu, 31 Dec 2026 08:48:16 GMT"
   },
   {
    "title": "Trump signs legislation to ban Chinese cars from US market",
@@ -26,7 +26,7 @@
    "date": "Thu, 31 Dec 2026 07:20:23 GMT"
   },
   {
-   "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
    "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
    "source": "BBC News",
@@ -191,7 +191,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
    "source": "BBC News",
    "category": "Markets",
-   "date": "Thu, 31 Dec 2026 08:58:57 GMT"
+   "date": "Thu, 31 Dec 2026 09:21:59 GMT"
   },
   {
    "title": "Bet365 boss gets £276m payout but profits fall",
@@ -258,6 +258,14 @@
    "date": "Thu, 31 Dec 2026 06:23:35 GMT"
   },
   {
+   "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
+   "summary": "What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?",
+   "url": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo",
+   "source": "BBC Sport",
+   "category": "Sport",
+   "date": "Thu, 31 Dec 2026 09:00:18 GMT"
+  },
+  {
    "title": "MBEs for Weston, Stoecker and Norris in New Year Honours",
    "summary": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
    "url": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo",
@@ -266,20 +274,12 @@
    "date": "Wed, 30 Dec 2026 22:31:28 GMT"
   },
   {
-   "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
-   "summary": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo",
+   "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card",
+   "summary": "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo",
    "source": "BBC Sport",
    "category": "Sport",
-   "date": "Thu, 31 Dec 2026 07:56:20 GMT"
-  },
-  {
-   "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
-   "summary": "What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?",
-   "url": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo",
-   "source": "BBC Sport",
-   "category": "Sport",
-   "date": "Thu, 31 Dec 2026 09:00:18 GMT"
+   "date": "Thu, 31 Dec 2026 00:06:24 GMT"
   },
   {
    "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
