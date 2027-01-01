@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T15:06:32.605Z",
+ "at": "2027-01-01T16:01:42.334Z",
  "items": [
   {
    "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
@@ -18,12 +18,20 @@
    "date": "Fri, 01 Jan 2027 13:10:09 GMT"
   },
   {
-   "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+   "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
    "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
    "source": "BBC News",
    "category": "World",
-   "date": "Fri, 01 Jan 2027 11:03:29 GMT"
+   "date": "Fri, 01 Jan 2027 15:39:51 GMT"
+  },
+  {
+   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+   "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o",
+   "source": "BBC News",
+   "category": "World",
+   "date": "Fri, 01 Jan 2027 15:21:46 GMT"
   },
   {
    "title": "In pictures: World rings in new year with spectacular celebrations",
@@ -58,14 +66,6 @@
    "date": "Fri, 01 Jan 2027 01:08:55 GMT"
   },
   {
-   "title": "'The toughest year for Cubans' - BBC reports from Havana",
-   "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-   "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo",
-   "source": "BBC News",
-   "category": "World",
-   "date": "Thu, 31 Dec 2026 21:09:02 GMT"
-  },
-  {
    "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
    "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
    "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
@@ -98,20 +98,20 @@
    "date": "Fri, 01 Jan 2027 09:13:35 EST"
   },
   {
+   "title": "B.C. premier says he supports expanding the use of involuntary care",
+   "summary": "Premier Lorne Doerkson says one of his priorities for the year ahead is making improvements to B.C.'s mental health and addictions system. Doerkson says it's an especially urgent need for people living in rural and remote parts of the province.",
+   "url": "https://www.cbc.ca/news/canada/british-columbia/b-c-premier-says-he-supports-expanding-the-use-of-involuntary-care-9.7472048?cmp=rss",
+   "source": "CBC News",
+   "category": "Canada",
+   "date": "Fri, 01 Jan 2027 08:00:00 EST"
+  },
+  {
    "title": "Why Trump can't use the Venezuela model for regime change in Cuba",
    "summary": "",
    "url": "https://www.cbc.ca/news/world/cuba-venezuela-change-trump-9.7477921?cmp=rss",
    "source": "CBC News",
    "category": "Canada",
    "date": "Mon, 28 Dec 2026 09:02:46 EST"
-  },
-  {
-   "title": "7 members of the same family among 14 killed in Israeli strikes across Gaza: health officials",
-   "summary": "Israeli strikes killed at least 14 people across Gaza early Friday morning, including seven members of one family, health officials said.",
-   "url": "https://www.cbc.ca/news/world/israeli-strikes-gaza-january-1-9.7478867?cmp=rss",
-   "source": "CBC News",
-   "category": "Canada",
-   "date": "Fri, 01 Jan 2027 05:54:22 EST"
   },
   {
    "title": "New year, new tax measures: What to expect in 2027",
@@ -279,7 +279,7 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo",
    "source": "BBC Sport",
    "category": "Sport",
-   "date": "Fri, 01 Jan 2027 14:09:28 GMT"
+   "date": "Fri, 01 Jan 2027 15:44:39 GMT"
   },
   {
    "title": "Cheltenham's New Year's Day meet abandoned after rain and snow",
@@ -322,6 +322,22 @@
    "date": "Fri, 01 Jan 2027 08:54:41 GMT"
   },
   {
+   "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+   "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+   "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
+   "source": "BBC News",
+   "category": "Science",
+   "date": "Fri, 01 Jan 2027 15:42:07 GMT"
+  },
+  {
+   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+   "source": "BBC News",
+   "category": "Science",
+   "date": "Fri, 01 Jan 2027 15:17:33 GMT"
+  },
+  {
    "title": "Storm Eric brings snow and ice warnings for parts of UK",
    "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
    "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
@@ -336,22 +352,6 @@
    "source": "BBC News",
    "category": "Science",
    "date": "Fri, 01 Jan 2027 11:53:42 GMT"
-  },
-  {
-   "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
-   "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
-   "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
-   "source": "BBC News",
-   "category": "Science",
-   "date": "Fri, 01 Jan 2027 09:03:55 GMT"
-  },
-  {
-   "title": "Meteor shower to light up sky",
-   "summary": "Meteor shower lights up sky",
-   "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o",
-   "source": "BBC News",
-   "category": "Science",
-   "date": "Fri, 01 Jan 2027 06:39:03 GMT"
   }
  ]
 }
