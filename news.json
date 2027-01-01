@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T19:08:22.415Z",
+ "at": "2027-01-01T19:57:16.200Z",
  "items": [
   {
    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
@@ -42,6 +42,14 @@
    "date": "Fri, 01 Jan 2027 15:21:46 GMT"
   },
   {
+   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+   "source": "BBC News",
+   "category": "World",
+   "date": "Fri, 01 Jan 2027 19:10:11 GMT"
+  },
+  {
    "title": "In pictures: World rings in new year with spectacular celebrations",
    "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
    "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo",
@@ -50,20 +58,12 @@
    "date": "Fri, 01 Jan 2027 11:47:07 GMT"
   },
   {
-   "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-   "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-   "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
-   "source": "BBC News",
-   "category": "World",
-   "date": "Fri, 01 Jan 2027 06:13:43 GMT"
-  },
-  {
-   "title": "Truck explosion in New York City injures at least three",
-   "summary": "The blast happened in the East Village nighbourhood at midday and could be heard blocks away.",
+   "title": "Truck explosion in New York City injures eight people",
+   "summary": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
    "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
    "source": "BBC News",
    "category": "World",
-   "date": "Fri, 01 Jan 2027 17:52:19 GMT"
+   "date": "Fri, 01 Jan 2027 19:12:43 GMT"
   },
   {
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -114,20 +114,20 @@
    "date": "Fri, 01 Jan 2027 12:22:40 EST"
   },
   {
+   "title": "Making a Murderer subject gets life prison sentence commuted by outgoing Wisconsin governor",
+   "summary": "Wisconsin Gov. Tony Evers has commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the 2015 Netflix series Making a Murderer.",
+   "url": "https://www.cbc.ca/news/world/making-a-murderer-brendan-dassey-prison-sentence-commuted-9.7479001?cmp=rss",
+   "source": "CBC News",
+   "category": "Canada",
+   "date": "Fri, 01 Jan 2027 14:40:00 EST"
+  },
+  {
    "title": "B.C. premier says he supports expanding the use of involuntary care",
    "summary": "Premier Lorne Doerkson says one of his priorities for the year ahead is making improvements to B.C.'s mental health and addictions system. Doerkson says it's an especially urgent need for people living in rural and remote parts of the province.",
    "url": "https://www.cbc.ca/news/canada/british-columbia/b-c-premier-says-he-supports-expanding-the-use-of-involuntary-care-9.7472048?cmp=rss",
    "source": "CBC News",
    "category": "Canada",
    "date": "Fri, 01 Jan 2027 08:00:00 EST"
-  },
-  {
-   "title": "Why Trump can't use the Venezuela model for regime change in Cuba",
-   "summary": "U.S. President Donald Trump will face significant obstacles if he believes he can impose a new U.S.-friendly regime on to Cuba in much the same way he installed new leadership in Venezuela, some experts warn.",
-   "url": "https://www.cbc.ca/news/world/cuba-venezuela-change-trump-9.7477921?cmp=rss",
-   "source": "CBC News",
-   "category": "Canada",
-   "date": "Fri, 01 Jan 2027 04:00:00 EST"
   },
   {
    "title": "White House plans tariffs hike on Canadian automobiles, parts to 35%",
@@ -287,7 +287,7 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no",
    "source": "BBC Sport",
    "category": "Sport",
-   "date": "Fri, 01 Jan 2027 17:25:08 GMT"
+   "date": "Fri, 01 Jan 2027 19:08:26 GMT"
   },
   {
    "title": "Patterson-White can handle decider - Atkinson",
@@ -322,6 +322,14 @@
    "date": "Fri, 01 Jan 2027 16:12:40 GMT"
   },
   {
+   "title": "Storm Eric brings snow and ice for parts of the UK",
+   "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
+   "source": "BBC News",
+   "category": "Science",
+   "date": "Fri, 01 Jan 2027 19:31:21 GMT"
+  },
+  {
    "title": "Kashmir avalanches kill at least 72 people",
    "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
    "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
@@ -344,14 +352,6 @@
    "source": "BBC News",
    "category": "Science",
    "date": "Fri, 01 Jan 2027 16:37:30 GMT"
-  },
-  {
-   "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
-   "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
-   "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
-   "source": "BBC News",
-   "category": "Science",
-   "date": "Fri, 01 Jan 2027 15:42:07 GMT"
   }
  ]
 }
