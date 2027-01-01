@@ -1,14 +1,6 @@
 {
- "at": "2027-01-01T17:50:30.955Z",
+ "at": "2027-01-01T19:08:22.415Z",
  "items": [
-  {
-   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-   "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
-   "source": "BBC News",
-   "category": "World",
-   "date": "Fri, 01 Jan 2027 10:41:37 GMT"
-  },
   {
    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
    "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
@@ -16,6 +8,22 @@
    "source": "BBC News",
    "category": "World",
    "date": "Fri, 01 Jan 2027 17:37:50 GMT"
+  },
+  {
+   "title": "Inside Havana shipyard targeted by US strikes",
+   "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+   "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko",
+   "source": "BBC News",
+   "category": "World",
+   "date": "Fri, 01 Jan 2027 17:12:38 GMT"
+  },
+  {
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+   "source": "BBC News",
+   "category": "World",
+   "date": "Fri, 01 Jan 2027 18:18:02 GMT"
   },
   {
    "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
@@ -50,6 +58,14 @@
    "date": "Fri, 01 Jan 2027 06:13:43 GMT"
   },
   {
+   "title": "Truck explosion in New York City injures at least three",
+   "summary": "The blast happened in the East Village nighbourhood at midday and could be heard blocks away.",
+   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+   "source": "BBC News",
+   "category": "World",
+   "date": "Fri, 01 Jan 2027 17:52:19 GMT"
+  },
+  {
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
@@ -64,22 +80,6 @@
    "source": "BBC News",
    "category": "World",
    "date": "Fri, 01 Jan 2027 01:08:55 GMT"
-  },
-  {
-   "title": "Powerful storm threatens second tornado near Los Angeles",
-   "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
-   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
-   "source": "BBC News",
-   "category": "World",
-   "date": "Fri, 01 Jan 2027 16:37:30 GMT"
-  },
-  {
-   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-   "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-   "source": "BBC News",
-   "category": "World",
-   "date": "Thu, 31 Dec 2026 20:15:31 GMT"
   },
   {
    "title": "LeBlanc calls U.S. tariff hikes 'not helpful,' with talks expected to continue over weekend",
@@ -98,6 +98,22 @@
    "date": "Fri, 01 Jan 2027 04:01:15 EST"
   },
   {
+   "title": "What London teens think of the U.K.'s ban on tobacco sales to those born after 2008",
+   "summary": "The United Kingdom's forever ban on tobacco sales to anyone born on or after Jan. 1, 2009, took effect today. Some British teens are welcoming it and encouraging other countries to follow suit, but raise question about whether it could lead to issues including an unregulated blac",
+   "url": "https://www.cbc.ca/news/world/uk-tobacco-ban-what-teens-think-9.7478935?cmp=rss",
+   "source": "CBC News",
+   "category": "Canada",
+   "date": "Fri, 01 Jan 2027 13:40:33 EST"
+  },
+  {
+   "title": "Zebra on the loose in Hamilton, public should keep distance: police",
+   "summary": "A zebra escaped from a horse facility on Thursday and is at large in rural Flamborough, Hamilton police said Friday.",
+   "url": "https://www.cbc.ca/news/canada/hamilton/zebra-on-the-loose-new-year-s-day-flamborough-9.7478954?cmp=rss",
+   "source": "CBC News",
+   "category": "Canada",
+   "date": "Fri, 01 Jan 2027 12:22:40 EST"
+  },
+  {
    "title": "B.C. premier says he supports expanding the use of involuntary care",
    "summary": "Premier Lorne Doerkson says one of his priorities for the year ahead is making improvements to B.C.'s mental health and addictions system. Doerkson says it's an especially urgent need for people living in rural and remote parts of the province.",
    "url": "https://www.cbc.ca/news/canada/british-columbia/b-c-premier-says-he-supports-expanding-the-use-of-involuntary-care-9.7472048?cmp=rss",
@@ -107,24 +123,8 @@
   },
   {
    "title": "Why Trump can't use the Venezuela model for regime change in Cuba",
-   "summary": "",
+   "summary": "U.S. President Donald Trump will face significant obstacles if he believes he can impose a new U.S.-friendly regime on to Cuba in much the same way he installed new leadership in Venezuela, some experts warn.",
    "url": "https://www.cbc.ca/news/world/cuba-venezuela-change-trump-9.7477921?cmp=rss",
-   "source": "CBC News",
-   "category": "Canada",
-   "date": "Mon, 28 Dec 2026 09:02:46 EST"
-  },
-  {
-   "title": "There's a good chance you'll fail at your New Year's resolutions. Here's what to do if that happens",
-   "summary": "",
-   "url": "https://www.cbc.ca/news/canada/new-year-s-resolutions-failures-9.7477971?cmp=rss",
-   "source": "CBC News",
-   "category": "Canada",
-   "date": "Fri, 01 Jan 2027 09:13:35 EST"
-  },
-  {
-   "title": "Going method: Stars dazzle by dressing the part on the red carpet",
-   "summary": "Method dressing for movie premieres, where stars channel a film's vibes or themes in their outfits, was everywhere this past year. Here's a peek of some standout moments.",
-   "url": "https://www.cbc.ca/news/entertainment/2026-method-fashion-9.7461517?cmp=rss",
    "source": "CBC News",
    "category": "Canada",
    "date": "Fri, 01 Jan 2027 04:00:00 EST"
@@ -282,14 +282,6 @@
    "date": "Fri, 01 Jan 2027 15:44:39 GMT"
   },
   {
-   "title": "Superb Smith dismantles Anderson to book Joyce semi-final",
-   "summary": "Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o",
-   "source": "BBC Sport",
-   "category": "Sport",
-   "date": "Fri, 01 Jan 2027 16:12:40 GMT"
-  },
-  {
    "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
    "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
    "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no",
@@ -314,20 +306,44 @@
    "date": "Fri, 01 Jan 2027 16:52:59 GMT"
   },
   {
-   "title": "We discussed following legends - Maresca on Moyes chat",
-   "summary": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o",
+   "title": "Is this really a 'weak ATP era'?",
+   "summary": "Going into the 2027 season, the quality of the ATP top 10 and Alexander Zverev's status as world number one remains under question - so is this a weak era?",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/c6rmym3djmvpo",
    "source": "BBC Sport",
    "category": "Sport",
-   "date": "Fri, 01 Jan 2027 12:50:54 GMT"
+   "date": "Fri, 01 Jan 2027 09:41:17 GMT"
   },
   {
-   "title": "Death toll from Kashmir avalanches rises to 72",
+   "title": "Superb Smith dismantles Anderson to book Joyce semi-final",
+   "summary": "Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o",
+   "source": "BBC Sport",
+   "category": "Sport",
+   "date": "Fri, 01 Jan 2027 16:12:40 GMT"
+  },
+  {
+   "title": "Kashmir avalanches kill at least 72 people",
+   "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+   "source": "BBC News",
+   "category": "Science",
+   "date": "Fri, 01 Jan 2027 18:29:39 GMT"
+  },
+  {
+   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
    "summary": "Search and rescue operations are taking place after avalanches struck a valley.",
    "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
    "source": "BBC News",
    "category": "Science",
    "date": "Fri, 01 Jan 2027 17:44:05 GMT"
+  },
+  {
+   "title": "Powerful storm threatens second tornado near Los Angeles",
+   "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
+   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+   "source": "BBC News",
+   "category": "Science",
+   "date": "Fri, 01 Jan 2027 16:37:30 GMT"
   },
   {
    "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
@@ -336,14 +352,6 @@
    "source": "BBC News",
    "category": "Science",
    "date": "Fri, 01 Jan 2027 15:42:07 GMT"
-  },
-  {
-   "title": "Storm Eric brings snow and ice warnings for parts of UK",
-   "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
-   "source": "BBC News",
-   "category": "Science",
-   "date": "Fri, 01 Jan 2027 12:47:33 GMT"
   }
  ]
 }
