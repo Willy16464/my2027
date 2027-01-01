@@ -1,22 +1,6 @@
 {
- "at": "2027-01-01T13:16:29.189Z",
+ "at": "2027-01-01T14:13:43.762Z",
  "items": [
-  {
-   "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-   "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
-   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
-   "source": "BBC News",
-   "category": "World",
-   "date": "Fri, 01 Jan 2027 11:53:42 GMT"
-  },
-  {
-   "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-   "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-   "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
-   "source": "BBC News",
-   "category": "World",
-   "date": "Fri, 01 Jan 2027 06:13:43 GMT"
-  },
   {
    "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
    "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
@@ -24,6 +8,22 @@
    "source": "BBC News",
    "category": "World",
    "date": "Fri, 01 Jan 2027 10:41:37 GMT"
+  },
+  {
+   "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+   "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+   "source": "BBC News",
+   "category": "World",
+   "date": "Fri, 01 Jan 2027 13:10:09 GMT"
+  },
+  {
+   "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+   "source": "BBC News",
+   "category": "World",
+   "date": "Fri, 01 Jan 2027 11:03:29 GMT"
   },
   {
    "title": "In pictures: World rings in new year with spectacular celebrations",
@@ -34,12 +34,12 @@
    "date": "Fri, 01 Jan 2027 11:47:07 GMT"
   },
   {
-   "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+   "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+   "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+   "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
    "source": "BBC News",
    "category": "World",
-   "date": "Fri, 01 Jan 2027 11:03:29 GMT"
+   "date": "Fri, 01 Jan 2027 06:13:43 GMT"
   },
   {
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -282,6 +282,14 @@
    "date": "Fri, 01 Jan 2027 11:01:11 GMT"
   },
   {
+   "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+   "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo",
+   "source": "BBC Sport",
+   "category": "Sport",
+   "date": "Fri, 01 Jan 2027 14:09:28 GMT"
+  },
+  {
    "title": "Patterson-White can handle decider - Atkinson",
    "summary": "Liam Patterson-White can handle the prospect of making his Test debut in England’s series decider against South Africa, says Gus Atkinson.",
    "url": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro",
@@ -296,14 +304,6 @@
    "source": "BBC Sport",
    "category": "Sport",
    "date": "Fri, 01 Jan 2027 12:50:54 GMT"
-  },
-  {
-   "title": "Will 2027 finally see a new name on the Rugby World Cup?",
-   "summary": "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno",
-   "source": "BBC Sport",
-   "category": "Sport",
-   "date": "Fri, 01 Jan 2027 08:54:41 GMT"
   },
   {
    "title": "The surprise contenders in Europe's top leagues",
@@ -322,20 +322,20 @@
    "date": "Thu, 31 Dec 2026 19:07:30 GMT"
   },
   {
-   "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-   "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
-   "source": "BBC News",
-   "category": "Science",
-   "date": "Fri, 01 Jan 2027 13:10:09 GMT"
-  },
-  {
    "title": "Storm Eric brings snow and ice warnings for parts of UK",
    "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
    "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
    "source": "BBC News",
    "category": "Science",
    "date": "Fri, 01 Jan 2027 12:47:33 GMT"
+  },
+  {
+   "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+   "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+   "source": "BBC News",
+   "category": "Science",
+   "date": "Fri, 01 Jan 2027 11:53:42 GMT"
   },
   {
    "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
