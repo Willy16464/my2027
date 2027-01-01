@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T05:20:43.524Z",
+ "at": "2027-01-01T07:35:14.851Z",
  "items": [
   {
    "title": "At least 60 dead after avalanche buries Kashmir village",
@@ -98,6 +98,14 @@
    "date": "Thu, 31 Dec 2026 19:55:00 EST"
   },
   {
+   "title": "Teens handed $115 fines after climbing cables of Vancouver's Lions Gate Bridge",
+   "summary": "Vancouver police slapped two 18-year-olds with $115 tickets after they climbed the cables of the Lions Gate Bridge on Wednesday night.",
+   "url": "https://www.cbc.ca/news/canada/british-columbia/teens-handed-115-fines-after-climbing-lions-gate-bridge-cables-9.7478595?cmp=rss",
+   "source": "CBC News",
+   "category": "Canada",
+   "date": "Thu, 31 Dec 2026 17:27:33 EST"
+  },
+  {
    "title": "What the U.S. Protect College Sports Act means for Canadian athletes",
    "summary": "U.S. President Donald Trump is expected to sign the Protect College Sports Act into law on Jan. 4, a bill he has supported previously that Congress passed recently and would impact Canadian athletes in the NCAA.",
    "url": "https://www.cbc.ca/sports/ncaa-protect-college-sports-act-explainer-9.7477519?cmp=rss",
@@ -120,14 +128,6 @@
    "source": "CBC News",
    "category": "Canada",
    "date": "Thu, 31 Dec 2026 21:07:30 EST"
-  },
-  {
-   "title": "World welcomes 2027 with fireworks and celebration",
-   "summary": "Revellers around the globe began celebrating with music and fireworks on Thursday to bid farewell to 2026 and ring in 2027. Jan. 1 dawned first on Kiritimati (Christmas Island) and the neighbouring Pacific islands just west of the International Date Line, followed by Samoa, Tonga",
-   "url": "https://www.cbc.ca/news/world/new-years-celebrations-2027-9.7478548?cmp=rss",
-   "source": "CBC News",
-   "category": "Canada",
-   "date": "Thu, 31 Dec 2026 16:50:40 EST"
   },
   {
    "title": "White House plans tariffs hike on Canadian automobiles, parts to 35%",
@@ -314,12 +314,20 @@
    "date": "Thu, 31 Dec 2026 19:48:17 GMT"
   },
   {
-   "title": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
+   "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
    "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
    "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
    "source": "BBC News",
    "category": "Science",
-   "date": "Fri, 01 Jan 2027 04:01:24 GMT"
+   "date": "Fri, 01 Jan 2027 06:56:01 GMT"
+  },
+  {
+   "title": "Meteor shower to light up sky",
+   "summary": "Meteor shower lights up sky",
+   "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o",
+   "source": "BBC News",
+   "category": "Science",
+   "date": "Fri, 01 Jan 2027 06:39:03 GMT"
   },
   {
    "title": "California's Rose Parade postponed for first time ever over relentless storm",
@@ -328,14 +336,6 @@
    "source": "BBC News",
    "category": "Science",
    "date": "Fri, 01 Jan 2027 02:43:08 GMT"
-  },
-  {
-   "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
-   "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
-   "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o",
-   "source": "BBC News",
-   "category": "Science",
-   "date": "Thu, 31 Dec 2026 19:11:20 GMT"
   }
  ]
 }
