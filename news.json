@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T16:01:42.334Z",
+ "at": "2027-01-01T16:59:47.732Z",
  "items": [
   {
    "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
@@ -10,7 +10,7 @@
    "date": "Fri, 01 Jan 2027 10:41:37 GMT"
   },
   {
-   "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
    "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
    "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
    "source": "BBC News",
@@ -18,12 +18,12 @@
    "date": "Fri, 01 Jan 2027 13:10:09 GMT"
   },
   {
-   "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
+   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
    "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
    "source": "BBC News",
    "category": "World",
-   "date": "Fri, 01 Jan 2027 15:39:51 GMT"
+   "date": "Fri, 01 Jan 2027 16:22:45 GMT"
   },
   {
    "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
@@ -66,12 +66,12 @@
    "date": "Fri, 01 Jan 2027 01:08:55 GMT"
   },
   {
-   "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-   "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+   "title": "Powerful storm threatens second tornado near Los Angeles",
+   "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
    "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
    "source": "BBC News",
    "category": "World",
-   "date": "Fri, 01 Jan 2027 02:52:11 GMT"
+   "date": "Fri, 01 Jan 2027 16:37:30 GMT"
   },
   {
    "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
@@ -282,6 +282,14 @@
    "date": "Fri, 01 Jan 2027 15:44:39 GMT"
   },
   {
+   "title": "Superb Smith dismantles Anderson to book Joyce semi-final",
+   "summary": "Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o",
+   "source": "BBC Sport",
+   "category": "Sport",
+   "date": "Fri, 01 Jan 2027 16:12:40 GMT"
+  },
+  {
    "title": "Cheltenham's New Year's Day meet abandoned after rain and snow",
    "summary": "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.",
    "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o",
@@ -314,14 +322,6 @@
    "date": "Fri, 01 Jan 2027 09:50:10 GMT"
   },
   {
-   "title": "Will 2027 finally see a new name on the Rugby World Cup?",
-   "summary": "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno",
-   "source": "BBC Sport",
-   "category": "Sport",
-   "date": "Fri, 01 Jan 2027 08:54:41 GMT"
-  },
-  {
    "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
    "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
    "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
@@ -344,14 +344,6 @@
    "source": "BBC News",
    "category": "Science",
    "date": "Fri, 01 Jan 2027 12:47:33 GMT"
-  },
-  {
-   "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-   "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
-   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
-   "source": "BBC News",
-   "category": "Science",
-   "date": "Fri, 01 Jan 2027 11:53:42 GMT"
   }
  ]
 }
