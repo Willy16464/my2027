@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T03:06:31.094Z",
+ "at": "2027-01-01T04:15:13.626Z",
  "items": [
   {
    "title": "At least 60 dead after avalanche buries Kashmir village",
@@ -15,7 +15,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
    "source": "BBC News",
    "category": "World",
-   "date": "Thu, 31 Dec 2026 23:49:15 GMT"
+   "date": "Fri, 01 Jan 2027 04:10:27 GMT"
   },
   {
    "title": "'The toughest year for Cubans' - BBC reports from Havana",
@@ -106,12 +106,12 @@
    "date": "Thu, 31 Dec 2026 12:24:58 EST"
   },
   {
-   "title": "Neil Young teases new tour for smaller Canadian towns and cities",
-   "summary": "Canadian musician Neil Young announced on Tuesday he's working on a new tour across Canada with his band The Chrome Hearts. The tour would take place in either 2027 or 2028, the musician said, and would focus on smaller Canadian cities and towns.",
-   "url": "https://www.cbc.ca/news/entertainment/neil-young-tour-canadian-towns-cities-2027-2028-9.7478169?cmp=rss",
+   "title": "California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state",
+   "summary": "The California Supreme Court on Thursday rejected Gov. Gavin Newsom's request to commute hundreds of prisoners' death sentences to life in prison without the possibility of parole.",
+   "url": "https://www.cbc.ca/news/world/newsom-death-sentences-court-rejects-9.7478834?cmp=rss",
    "source": "CBC News",
    "category": "Canada",
-   "date": "Thu, 31 Dec 2026 12:48:27 EST"
+   "date": "Thu, 31 Dec 2026 22:26:50 EST"
   },
   {
    "title": "Canada tops Czechia 5-1 on New Year's Eve at world juniors",
@@ -226,14 +226,6 @@
    "date": "Thu, 31 Dec 2026 08:11:04 GMT"
   },
   {
-   "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-   "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
-   "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
-   "source": "BBC News",
-   "category": "Markets",
-   "date": "Thu, 31 Dec 2026 00:07:05 GMT"
-  },
-  {
    "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
    "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
    "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
@@ -322,6 +314,14 @@
    "date": "Thu, 31 Dec 2026 19:48:17 GMT"
   },
   {
+   "title": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
+   "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+   "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
+   "source": "BBC News",
+   "category": "Science",
+   "date": "Fri, 01 Jan 2027 04:01:24 GMT"
+  },
+  {
    "title": "California's Rose Parade postponed for first time ever over relentless storm",
    "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
    "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
@@ -336,14 +336,6 @@
    "source": "BBC News",
    "category": "Science",
    "date": "Thu, 31 Dec 2026 19:11:20 GMT"
-  },
-  {
-   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-   "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
-   "source": "BBC News",
-   "category": "Science",
-   "date": "Thu, 31 Dec 2026 17:53:40 GMT"
   }
  ]
 }
