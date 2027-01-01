@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T11:56:12.298Z",
+ "at": "2027-01-01T13:16:29.189Z",
  "items": [
   {
    "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
@@ -24,6 +24,14 @@
    "source": "BBC News",
    "category": "World",
    "date": "Fri, 01 Jan 2027 10:41:37 GMT"
+  },
+  {
+   "title": "In pictures: World rings in new year with spectacular celebrations",
+   "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+   "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo",
+   "source": "BBC News",
+   "category": "World",
+   "date": "Fri, 01 Jan 2027 11:47:07 GMT"
   },
   {
    "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
@@ -74,36 +82,12 @@
    "date": "Thu, 31 Dec 2026 20:15:31 GMT"
   },
   {
-   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-   "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-   "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
-   "source": "BBC News",
-   "category": "World",
-   "date": "Thu, 31 Dec 2026 12:33:17 GMT"
-  },
-  {
-   "title": "Carney decries U.S. tariff hike on Canadian automobiles as 'entirely unjustified'",
+   "title": "Canada reviewing new U.S. tariff hikes, will not hesitate to act if implemented, Carney says",
    "summary": "",
    "url": "https://www.cbc.ca/news/world/white-house-plans-tariffs-hike-on-canadian-automobiles-parts-to-35-9.7478575?cmp=rss",
    "source": "CBC News",
    "category": "Canada",
    "date": "Fri, 10 Oct 2025 06:26:20 EDT"
-  },
-  {
-   "title": "New year, new tax measures: What to expect in 2027",
-   "summary": "",
-   "url": "https://www.cbc.ca/news/politics/tax-changes-new-2027-9.7467125?cmp=rss",
-   "source": "CBC News",
-   "category": "Canada",
-   "date": "Fri, 01 Jan 2027 04:01:15 EST"
-  },
-  {
-   "title": "7 members of the same family among 14 killed in Israeli strikes across Gaza: health officials",
-   "summary": "Israeli strikes killed at least 14 people across Gaza early Friday morning, including seven members of one family, health officials said.",
-   "url": "https://www.cbc.ca/news/world/israeli-strikes-gaza-january-1-9.7478867?cmp=rss",
-   "source": "CBC News",
-   "category": "Canada",
-   "date": "Fri, 01 Jan 2027 05:54:22 EST"
   },
   {
    "title": "Why Trump can't use the Venezuela model for regime change in Cuba",
@@ -114,9 +98,25 @@
    "date": "Mon, 28 Dec 2026 09:02:46 EST"
   },
   {
-   "title": "There’s growing anger after a year of climate setbacks. That could be a good thing for 2027",
-   "summary": "From the courts to international summits, the fight over climate action got more pronounced in 2026. Here are two of the key venues that will try to harness this anger to drive climate advocacy over the next year.",
-   "url": "https://www.cbc.ca/news/science/climate-law-negotiations-fossil-fuels-9.7477423?cmp=rss",
+   "title": "7 members of the same family among 14 killed in Israeli strikes across Gaza: health officials",
+   "summary": "Israeli strikes killed at least 14 people across Gaza early Friday morning, including seven members of one family, health officials said.",
+   "url": "https://www.cbc.ca/news/world/israeli-strikes-gaza-january-1-9.7478867?cmp=rss",
+   "source": "CBC News",
+   "category": "Canada",
+   "date": "Fri, 01 Jan 2027 05:54:22 EST"
+  },
+  {
+   "title": "New year, new tax measures: What to expect in 2027",
+   "summary": "",
+   "url": "https://www.cbc.ca/news/politics/tax-changes-new-2027-9.7467125?cmp=rss",
+   "source": "CBC News",
+   "category": "Canada",
+   "date": "Fri, 01 Jan 2027 04:01:15 EST"
+  },
+  {
+   "title": "Going method: Stars dazzle by dressing the part on the red carpet",
+   "summary": "Method dressing for movie premieres, where stars channel a film's vibes or themes in their outfits, was everywhere this past year. Here's a peek of some standout moments.",
+   "url": "https://www.cbc.ca/news/entertainment/2026-method-fashion-9.7461517?cmp=rss",
    "source": "CBC News",
    "category": "Canada",
    "date": "Fri, 01 Jan 2027 04:00:00 EST"
@@ -274,20 +274,28 @@
    "date": "Tue, 29 Dec 2026 01:44:59 GMT"
   },
   {
-   "title": "The men's footballers who could be on the move in January",
-   "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no",
-   "source": "BBC Sport",
-   "category": "Sport",
-   "date": "Thu, 31 Dec 2026 19:07:30 GMT"
-  },
-  {
    "title": "Cheltenham's New Year's Day meet abandoned after rain and snow",
    "summary": "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.",
    "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o",
    "source": "BBC Sport",
    "category": "Sport",
    "date": "Fri, 01 Jan 2027 11:01:11 GMT"
+  },
+  {
+   "title": "Patterson-White can handle decider - Atkinson",
+   "summary": "Liam Patterson-White can handle the prospect of making his Test debut in England’s series decider against South Africa, says Gus Atkinson.",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro",
+   "source": "BBC Sport",
+   "category": "Sport",
+   "date": "Fri, 01 Jan 2027 12:36:19 GMT"
+  },
+  {
+   "title": "We discussed following legends - Maresca on Moyes chat",
+   "summary": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o",
+   "source": "BBC Sport",
+   "category": "Sport",
+   "date": "Fri, 01 Jan 2027 12:50:54 GMT"
   },
   {
    "title": "Will 2027 finally see a new name on the Rugby World Cup?",
@@ -298,22 +306,6 @@
    "date": "Fri, 01 Jan 2027 08:54:41 GMT"
   },
   {
-   "title": "The rising cost of running a marathon",
-   "summary": "The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'.",
-   "url": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo",
-   "source": "BBC Sport",
-   "category": "Sport",
-   "date": "Fri, 01 Jan 2027 08:45:41 GMT"
-  },
-  {
-   "title": "England face Ireland, France and Italy in World Cup warm-ups",
-   "summary": "England will face Ireland, France and Italy as they prepare for the 2027 Rugby World Cup in Australia.",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo",
-   "source": "BBC Sport",
-   "category": "Sport",
-   "date": "Fri, 01 Jan 2027 10:00:07 GMT"
-  },
-  {
    "title": "The surprise contenders in Europe's top leagues",
    "summary": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
    "url": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o",
@@ -322,12 +314,28 @@
    "date": "Fri, 01 Jan 2027 09:50:10 GMT"
   },
   {
-   "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
-   "summary": "The start of 2027 has seen snowfall for some in the UK, including the west of England, the Midlands and south Wales.",
+   "title": "The men's footballers who could be on the move in January",
+   "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no",
+   "source": "BBC Sport",
+   "category": "Sport",
+   "date": "Thu, 31 Dec 2026 19:07:30 GMT"
+  },
+  {
+   "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+   "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+   "source": "BBC News",
+   "category": "Science",
+   "date": "Fri, 01 Jan 2027 13:10:09 GMT"
+  },
+  {
+   "title": "Storm Eric brings snow and ice warnings for parts of UK",
+   "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
    "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
    "source": "BBC News",
    "category": "Science",
-   "date": "Fri, 01 Jan 2027 10:15:18 GMT"
+   "date": "Fri, 01 Jan 2027 12:47:33 GMT"
   },
   {
    "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
