@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T19:57:16.200Z",
+ "at": "2027-01-01T20:56:13.987Z",
  "items": [
   {
    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
@@ -31,7 +31,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
    "source": "BBC News",
    "category": "World",
-   "date": "Fri, 01 Jan 2027 16:22:45 GMT"
+   "date": "Fri, 01 Jan 2027 20:09:27 GMT"
   },
   {
    "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
@@ -47,7 +47,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
    "source": "BBC News",
    "category": "World",
-   "date": "Fri, 01 Jan 2027 19:10:11 GMT"
+   "date": "Fri, 01 Jan 2027 20:52:08 GMT"
   },
   {
    "title": "In pictures: World rings in new year with spectacular celebrations",
@@ -59,11 +59,19 @@
   },
   {
    "title": "Truck explosion in New York City injures eight people",
-   "summary": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
+   "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
    "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
    "source": "BBC News",
    "category": "World",
-   "date": "Fri, 01 Jan 2027 19:12:43 GMT"
+   "date": "Fri, 01 Jan 2027 20:38:39 GMT"
+  },
+  {
+   "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+   "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko",
+   "source": "BBC News",
+   "category": "World",
+   "date": "Fri, 01 Jan 2027 19:52:32 GMT"
   },
   {
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -72,14 +80,6 @@
    "source": "BBC News",
    "category": "World",
    "date": "Fri, 01 Jan 2027 04:10:27 GMT"
-  },
-  {
-   "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-   "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-   "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
-   "source": "BBC News",
-   "category": "World",
-   "date": "Fri, 01 Jan 2027 01:08:55 GMT"
   },
   {
    "title": "LeBlanc calls U.S. tariff hikes 'not helpful,' with talks expected to continue over weekend",
@@ -114,20 +114,20 @@
    "date": "Fri, 01 Jan 2027 12:22:40 EST"
   },
   {
-   "title": "Making a Murderer subject gets life prison sentence commuted by outgoing Wisconsin governor",
-   "summary": "Wisconsin Gov. Tony Evers has commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the 2015 Netflix series Making a Murderer.",
-   "url": "https://www.cbc.ca/news/world/making-a-murderer-brendan-dassey-prison-sentence-commuted-9.7479001?cmp=rss",
+   "title": "Kiefer Sutherland charged with 3 misdemeanours in assault case involving ride-share driver",
+   "summary": "A Los Angeles prosecutor has charged Canadian actor Kiefer Sutherland with three misdemeanour offences, one each for criminal threats, battery and assault likely to produce great bodily injury, related to an alleged incident dating back to January 2026.",
+   "url": "https://www.cbc.ca/news/entertainment/kiefer-sutherland-assault-charges-9.7478999?cmp=rss",
    "source": "CBC News",
    "category": "Canada",
-   "date": "Fri, 01 Jan 2027 14:40:00 EST"
+   "date": "Fri, 01 Jan 2027 14:58:27 EST"
   },
   {
-   "title": "B.C. premier says he supports expanding the use of involuntary care",
-   "summary": "Premier Lorne Doerkson says one of his priorities for the year ahead is making improvements to B.C.'s mental health and addictions system. Doerkson says it's an especially urgent need for people living in rural and remote parts of the province.",
-   "url": "https://www.cbc.ca/news/canada/british-columbia/b-c-premier-says-he-supports-expanding-the-use-of-involuntary-care-9.7472048?cmp=rss",
+   "title": "Manitoba family gets purrfect Christmas present as cat missing for nearly 3 years returns home for holidays",
+   "summary": "A Manitoba family was overwhelmed with joy after an unexpected gift from Santa Claws — a surprise phone call from a local animal rescue saying their cat who went missing nearly three years ago had been found.",
+   "url": "https://www.cbc.ca/news/canada/manitoba/missing-cat-la-broquerie-9.7478933?cmp=rss",
    "source": "CBC News",
    "category": "Canada",
-   "date": "Fri, 01 Jan 2027 08:00:00 EST"
+   "date": "Fri, 01 Jan 2027 13:30:46 EST"
   },
   {
    "title": "White House plans tariffs hike on Canadian automobiles, parts to 35%",
@@ -298,6 +298,14 @@
    "date": "Fri, 01 Jan 2027 12:36:19 GMT"
   },
   {
+   "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+   "summary": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po",
+   "source": "BBC Sport",
+   "category": "Sport",
+   "date": "Fri, 01 Jan 2027 20:17:58 GMT"
+  },
+  {
    "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
    "summary": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o",
@@ -312,14 +320,6 @@
    "source": "BBC Sport",
    "category": "Sport",
    "date": "Fri, 01 Jan 2027 09:41:17 GMT"
-  },
-  {
-   "title": "Superb Smith dismantles Anderson to book Joyce semi-final",
-   "summary": "Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o",
-   "source": "BBC Sport",
-   "category": "Sport",
-   "date": "Fri, 01 Jan 2027 16:12:40 GMT"
   },
   {
    "title": "Storm Eric brings snow and ice for parts of the UK",
