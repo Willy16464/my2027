@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T09:55:52.246Z",
+ "at": "2027-01-02T10:51:25.152Z",
  "items": [
   {
    "title": "What we know about US and Israel's latest strikes on Iran",
@@ -42,28 +42,12 @@
    "date": "Fri, 01 Jan 2027 22:20:53 GMT"
   },
   {
-   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-   "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-   "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o",
-   "source": "BBC News",
-   "category": "World",
-   "date": "Fri, 01 Jan 2027 15:21:46 GMT"
-  },
-  {
    "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
    "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
    "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo",
    "source": "BBC News",
    "category": "World",
    "date": "Sat, 02 Jan 2027 02:33:52 GMT"
-  },
-  {
-   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-   "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
-   "source": "BBC News",
-   "category": "World",
-   "date": "Fri, 01 Jan 2027 17:37:50 GMT"
   },
   {
    "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
@@ -80,6 +64,22 @@
    "source": "BBC News",
    "category": "World",
    "date": "Sat, 02 Jan 2027 06:01:22 GMT"
+  },
+  {
+   "title": "Truck explosion in New York City injures eight people",
+   "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+   "source": "BBC News",
+   "category": "World",
+   "date": "Fri, 01 Jan 2027 20:38:39 GMT"
+  },
+  {
+   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+   "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+   "source": "BBC News",
+   "category": "World",
+   "date": "Fri, 01 Jan 2027 21:48:47 GMT"
   },
   {
    "title": "Tehran fires retaliatory strikes after U.S., Israel renew attacks against Iran",
@@ -360,14 +360,6 @@
    "source": "BBC News",
    "category": "Science",
    "date": "Fri, 01 Jan 2027 22:23:24 GMT"
-  },
-  {
-   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
-   "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
-   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
-   "source": "BBC News",
-   "category": "Science",
-   "date": "Fri, 01 Jan 2027 21:48:47 GMT"
   }
  ]
 }
