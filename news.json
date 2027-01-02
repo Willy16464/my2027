@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T23:50:05.996Z",
+ "at": "2027-01-02T01:22:24.797Z",
  "items": [
   {
    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
@@ -82,12 +82,12 @@
    "date": "Fri, 01 Jan 2027 04:10:27 GMT"
   },
   {
-   "title": "U.S., Israel announce fresh wave of attacks on Iran",
-   "summary": "President Donald Trump said Friday that the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict.",
-   "url": "https://www.cbc.ca/news/world/explosions-reported-iran-tehran-mashhad-9.7479076?cmp=rss",
+   "title": "U.S., Israel launch joint strikes against Iran after months-long lull in conflict",
+   "summary": "",
+   "url": "https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-9.7479106?cmp=rss",
    "source": "CBC News",
    "category": "Canada",
-   "date": "Fri, 01 Jan 2027 18:08:00 EST"
+   "date": "Fri, 01 Jan 2027 19:25:55 EST"
   },
   {
    "title": "Counting on Democrats to save Canada from Trump's tariffs? One trade lawyer calls it 'pure fantasy'",
@@ -274,6 +274,14 @@
    "date": "Tue, 29 Dec 2026 01:44:59 GMT"
   },
   {
+   "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+   "summary": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o",
+   "source": "BBC Sport",
+   "category": "Sport",
+   "date": "Fri, 01 Jan 2027 23:51:39 GMT"
+  },
+  {
    "title": "My family received death threats - Calvert-Lewin",
    "summary": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
    "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no",
@@ -287,7 +295,7 @@
    "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o",
    "source": "BBC Sport",
    "category": "Sport",
-   "date": "Fri, 01 Jan 2027 22:49:28 GMT"
+   "date": "Sat, 02 Jan 2027 00:03:42 GMT"
   },
   {
    "title": "Leeds beat struggling Everton to jump into top four",
@@ -314,12 +322,20 @@
    "date": "Fri, 01 Jan 2027 19:08:26 GMT"
   },
   {
-   "title": "Patterson-White can handle decider - Atkinson",
-   "summary": "Liam Patterson-White can handle the prospect of making his Test debut in England’s series decider against South Africa, says Gus Atkinson.",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro",
-   "source": "BBC Sport",
-   "category": "Sport",
-   "date": "Fri, 01 Jan 2027 12:36:19 GMT"
+   "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+   "summary": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+   "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo",
+   "source": "BBC News",
+   "category": "Science",
+   "date": "Sat, 02 Jan 2027 01:17:07 GMT"
+  },
+  {
+   "title": "Storm Eric brings snow and ice for parts of the UK",
+   "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
+   "source": "BBC News",
+   "category": "Science",
+   "date": "Sat, 02 Jan 2027 00:36:58 GMT"
   },
   {
    "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
@@ -338,28 +354,12 @@
    "date": "Fri, 01 Jan 2027 21:48:47 GMT"
   },
   {
-   "title": "Storm Eric brings snow and ice for parts of the UK",
-   "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
-   "source": "BBC News",
-   "category": "Science",
-   "date": "Fri, 01 Jan 2027 19:31:21 GMT"
-  },
-  {
    "title": "Kashmir avalanches kill at least 72 people",
    "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
    "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
    "source": "BBC News",
    "category": "Science",
    "date": "Fri, 01 Jan 2027 18:29:39 GMT"
-  },
-  {
-   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-   "summary": "Search and rescue operations are taking place after avalanches struck a valley.",
-   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
-   "source": "BBC News",
-   "category": "Science",
-   "date": "Fri, 01 Jan 2027 17:44:05 GMT"
   }
  ]
 }
